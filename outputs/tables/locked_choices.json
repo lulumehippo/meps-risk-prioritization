@@ -1,0 +1,26 @@
+{
+  "classifier": "Histogram boosting",
+  "members": [
+    "Histogram boosting"
+  ],
+  "calibration": false,
+  "threshold": 0.09000000000000001,
+  "small_baseline_threshold": 0.09000000000000001,
+  "selection_metric": "validation average precision",
+  "seed": 606,
+  "used_locked_choices": true,
+  "fresh_selection": {
+    "classifier": "Histogram boosting",
+    "calibration": false,
+    "threshold": 0.09000000000000001,
+    "small_baseline_threshold": 0.09000000000000001
+  },
+  "cost_roles": {
+    "MAE-selected": "CatBoost | CV-MAE",
+    "RMSE-selected": "Extra Trees | CV-MAE"
+  },
+  "cost_fresh_selection": {
+    "MAE": "CatBoost | CV-MAE",
+    "RMSE": "Extra Trees | CV-MAE"
+  }
+}

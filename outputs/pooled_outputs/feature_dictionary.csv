@@ -1,0 +1,31 @@
+feature,source_variable,display_name,feature_type,HC252_label,HC257_label,treatment
+AGEY1X,AGEY1X,Age at year-1 end,numeric,AGE AS OF 12/31/22 (EDITED/IMPUTED),AGE AS OF 12/31/23 (EDITED/IMPUTED),numeric; median imputation
+FAMSY1,FAMSY1,Year-1 family size,numeric,FAMILY SIZE OF RESPONDING 12/31 FAMILY 22,FAMILY SIZE OF RESPONDING 12/31 FAMILY 23,numeric; median imputation
+Log_TOTEXPY1,TOTEXPY1,Prior-year total expenditure,numeric,TOTAL HEALTH CARE EXP 22,TOTAL HEALTH CARE EXP 23,log1p; median imputation
+Log_IPDISY1,IPDISY1,Prior-year hospital discharges,numeric,# HOSPITAL DISCHARGES 22,# HOSPITAL DISCHARGES 23,log1p; median imputation
+Log_ERTOTY1,ERTOTY1,Prior-year emergency visits,numeric,# EMERGENCY ROOM VISITS 22,# EMERGENCY ROOM VISITS 23,log1p; median imputation
+Log_RXTOTY1,RXTOTY1,Prior-year prescriptions incl. refills,numeric,# PRESC MEDS INCL REFILLS 22,# PRESC MEDS INCL REFILLS 23,log1p; median imputation
+Log_OBTOTVY1,OBTOTVY1,Prior-year office-based visits,numeric,# OFFICE-BASED PROVIDER VISITS 22,# OFFICE-BASED PROVIDER VISITS 23,log1p; median imputation
+Log_OPTOTVY1,OPTOTVY1,Prior-year outpatient visits,numeric,# OUTPATIENT DEPT PROVIDER VISITS 22,# OUTPATIENT DEPT PROVIDER VISITS 23,log1p; median imputation
+Log_DVTOTY1,DVTOTY1,Prior-year dental visits,numeric,# DENTAL CARE VISITS 22,# DENTAL CARE VISITS 23,log1p; median imputation
+SEX,SEX,Sex,categorical,SEX,SEX,one-hot category; explicit special codes
+REGIONY1,REGIONY1,Census region,categorical,CENSUS REGION AS OF 12/31/22,CENSUS REGION AS OF 12/31/23,one-hot category; explicit special codes
+POVCATY1,POVCATY1,Family income vs poverty line,categorical,FAMILY INC AS % OF POVERTY LINE - CATEGORICAL 22,FAMILY INC AS % OF POVERTY LINE - CATEGORICAL 23,one-hot category; explicit special codes
+INSURCY1,INSURCY1,Insurance coverage,categorical,FULL YEAR INSURANCE COVERAGE STATUS 2022,FULL YEAR INSURANCE COVERAGE STATUS 2023,one-hot category; explicit special codes
+MARRYY1X,MARRYY1X,Marital status,categorical,MARITAL STATUS-12/31/22 (EDITED/IMPUTED),MARITAL STATUS-12/31/23 (EDITED/IMPUTED),one-hot category; explicit special codes
+RTHLTH2,RTHLTH2,Perceived physical health,categorical,PERCEIVED HEALTH STATUS R2,PERCEIVED HEALTH STATUS R2,one-hot category; explicit special codes
+MNHLTH2,MNHLTH2,Perceived mental health,categorical,PERCEIVED MENTAL HEALTH STATUS R2,PERCEIVED MENTAL HEALTH STATUS R2,one-hot category; explicit special codes
+ADLHLP1,ADLHLP1,Needs help with daily activities (ADL),categorical,ADL SCREENER R1,ADL SCREENER R1,one-hot category; explicit special codes
+IADLHP1,IADLHP1,Needs help with instrumental activities (IADL),categorical,IADL SCREENER R1,IADL SCREENER R1,one-hot category; explicit special codes
+HIBPDXY1,HIBPDXY1,High blood pressure,categorical,HIGH BLOOD PRESSURE DIAG (>17) 22,HIGH BLOOD PRESSURE DIAG (>17) 23,one-hot category; explicit special codes
+CHDDXY1,CHDDXY1,Coronary heart disease,categorical,CORONARY HRT DISEASE DIAG (>17) 22,CORONARY HRT DISEASE DIAG (>17) 23,one-hot category; explicit special codes
+ANGIDXY1,ANGIDXY1,Angina,categorical,ANGINA DIAGNOSIS (>17) 22,ANGINA DIAGNOSIS (>17) 23,one-hot category; explicit special codes
+MIDXY1,MIDXY1,Heart attack,categorical,HEART ATTACK (MI) DIAG (>17) 22,HEART ATTACK (MI) DIAG (>17) 23,one-hot category; explicit special codes
+OHRTDXY1,OHRTDXY1,Other heart disease,categorical,OTHER HEART DISEASE DIAG (>17) 22,OTHER HEART DISEASE DIAG (>17) 23,one-hot category; explicit special codes
+STRKDXY1,STRKDXY1,Stroke,categorical,STROKE DIAGNOSIS (>17) 22,STROKE DIAGNOSIS (>17) 23,one-hot category; explicit special codes
+EMPHDXY1,EMPHDXY1,Emphysema,categorical,EMPHYSEMA DIAGNOSIS (>17) 22,EMPHYSEMA DIAGNOSIS (>17) 23,one-hot category; explicit special codes
+CHOLDXY1,CHOLDXY1,High cholesterol,categorical,HIGH CHOLESTEROL DIAGNOSIS (>17) 22,HIGH CHOLESTEROL DIAGNOSIS (>17) 23,one-hot category; explicit special codes
+CANCERY1,CANCERY1,Cancer,categorical,CANCER DIAGNOSIS (>17) 22,CANCER DIAGNOSIS (>17) 23,one-hot category; explicit special codes
+DIABDXY1_M18,DIABDXY1_M18,Diabetes,categorical,DIABETES DIAGNOSIS 22,DIABETES DIAGNOSIS 23,one-hot category; explicit special codes
+ASTHDXY1,ASTHDXY1,Asthma,categorical,ASTHMA DIAGNOSIS 22,ASTHMA DIAGNOSIS 23,one-hot category; explicit special codes
+ARTHDXY1,ARTHDXY1,Arthritis,categorical,ARTHRITIS DIAGNOSIS (>17) 22,ARTHRITIS DIAGNOSIS (>17) 23,one-hot category; explicit special codes

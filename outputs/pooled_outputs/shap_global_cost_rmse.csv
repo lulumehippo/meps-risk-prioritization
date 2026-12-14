@@ -1,0 +1,31 @@
+rank,feature,display_name,mean_abs_shap,mean_signed_shap,share_of_total_abs,units,method
+1,Log_TOTEXPY1,Prior-year total expenditure,4653.789540012455,-92.57636076745206,0.3070586438909454,dollars,TreeExplainer path-dependent
+2,Log_RXTOTY1,Prior-year prescriptions incl. refills,2388.208305185475,265.20816043968546,0.15757481020883948,dollars,TreeExplainer path-dependent
+3,ARTHDXY1,Arthritis,1129.310944155847,-2.7205334708962723,0.07451232679567402,dollars,TreeExplainer path-dependent
+4,CANCERY1,Cancer,978.3099707884926,-44.58650354707776,0.06454923033208351,dollars,TreeExplainer path-dependent
+5,Log_OBTOTVY1,Prior-year office-based visits,848.5200744910925,68.95352150325779,0.05598564807182525,dollars,TreeExplainer path-dependent
+6,Log_OPTOTVY1,Prior-year outpatient visits,735.4230351444829,-29.606530030294067,0.04852346628829795,dollars,TreeExplainer path-dependent
+7,DIABDXY1_M18,Diabetes,493.76737963774764,-36.30213404692048,0.032578942533947636,dollars,TreeExplainer path-dependent
+8,REGIONY1,Census region,410.6123091967714,7.82603784221313,0.027092342217639852,dollars,TreeExplainer path-dependent
+9,OHRTDXY1,Other heart disease,362.58873274484415,-51.17577591183802,0.023923730028941166,dollars,TreeExplainer path-dependent
+10,RTHLTH2,Perceived physical health,259.1937865831008,-22.075844800152232,0.017101695710320636,dollars,TreeExplainer path-dependent
+11,ADLHLP1,Needs help with daily activities (ADL),249.51774666538296,-49.872901213583624,0.016463267248993795,dollars,TreeExplainer path-dependent
+12,MNHLTH2,Perceived mental health,241.7197068610396,5.951336071418636,0.015948749884866737,dollars,TreeExplainer path-dependent
+13,Log_IPDISY1,Prior-year hospital discharges,213.48479393116642,82.81954872151033,0.014085800561506795,dollars,TreeExplainer path-dependent
+14,SEX,Sex,213.15603077176686,12.029387067758352,0.014064108654509588,dollars,TreeExplainer path-dependent
+15,MARRYY1X,Marital status,208.39496124755186,9.0298819279371,0.013749971640146007,dollars,TreeExplainer path-dependent
+16,IADLHP1,Needs help with instrumental activities (IADL),195.81289382003536,-24.60009519245066,0.01291980247834345,dollars,TreeExplainer path-dependent
+17,Log_ERTOTY1,Prior-year emergency visits,195.23753392084518,-3.681202560600428,0.012881840033141405,dollars,TreeExplainer path-dependent
+18,INSURCY1,Insurance coverage,194.7631979791964,10.404775844177259,0.012850543183608537,dollars,TreeExplainer path-dependent
+19,HIBPDXY1,High blood pressure,190.0581660807946,48.62017071869473,0.01254010355118308,dollars,TreeExplainer path-dependent
+20,POVCATY1,Family income vs poverty line,174.17542940784864,20.054348360620875,0.011492155090656282,dollars,TreeExplainer path-dependent
+21,ASTHDXY1,Asthma,139.40976863482493,-0.7010894063254155,0.00919830476520544,dollars,TreeExplainer path-dependent
+22,AGEY1X,Age at year-1 end,132.21180692301976,14.38078677703455,0.008723380761229117,dollars,TreeExplainer path-dependent
+23,Log_DVTOTY1,Prior-year dental visits,124.52754829602293,1.037821380173916,0.008216370718547507,dollars,TreeExplainer path-dependent
+24,CHDDXY1,Coronary heart disease,111.97810600470923,8.684116997472241,0.0073883541745187135,dollars,TreeExplainer path-dependent
+25,CHOLDXY1,High cholesterol,100.95465268288795,27.101715971692403,0.0066610229106333855,dollars,TreeExplainer path-dependent
+26,MIDXY1,Heart attack,79.31371317300531,4.944145059051309,0.005233146234797984,dollars,TreeExplainer path-dependent
+27,FAMSY1,Year-1 family size,73.12620497689637,9.890546063472252,0.004824892303367249,dollars,TreeExplainer path-dependent
+28,STRKDXY1,Stroke,23.384116330657793,-3.093852875987863,0.001542892085545552,dollars,TreeExplainer path-dependent
+29,EMPHDXY1,Emphysema,21.783824455779975,-1.7670557032267025,0.001437304273998671,dollars,TreeExplainer path-dependent
+30,ANGIDXY1,Angina,13.294161373029077,2.8755395762672613,0.0008771533666859314,dollars,TreeExplainer path-dependent

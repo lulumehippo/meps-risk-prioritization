@@ -1,0 +1,4 @@
+Group,People,Hospitalized next year,Hit rate (% of the group),How to read it
+On both lists,22,11,50.0,People both models agree are high risk
+Only on the model's list,28,13,46.4,People the model added that the baseline missed
+Only on the baseline's list,28,9,32.1,People the baseline picked that the model did not

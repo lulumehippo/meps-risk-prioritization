@@ -1,0 +1,13 @@
+endpoint,check,value,threshold,pass
+risk,additivity_max_abs_error,2.1141679518166256e-09,1e-06,True
+risk,rows_repaired_with_permutation,0.0,,True
+risk,background_stability_rank_spearman,0.9968715083798882,0.9,True
+risk,background_stability_median_row_corr,0.9933403224175916,0.9,True
+risk,permutation_agreement_rank_spearman,0.9959776536312849,0.8,True
+risk,permutation_agreement_median_row_corr,0.9983244919809957,0.8,True
+cost_mae,additivity_max_abs_error,1.0186340659856796e-10,0.01,True
+cost_mae,rows_repaired_with_permutation,0.0,,True
+cost_mae,rows_with_negative_raw_prediction_clipped_to_0,87.0,,True
+cost_rmse,additivity_max_abs_error,9.74978320300579e-10,0.01,True
+cost_rmse,rows_repaired_with_permutation,0.0,,True
+cost_rmse,rows_with_negative_raw_prediction_clipped_to_0,0.0,,True

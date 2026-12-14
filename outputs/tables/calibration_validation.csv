@@ -1,0 +1,3 @@
+version,Validation_Brier,Validation_LogLoss
+raw,0.06725290903612591,0.2441469972251067
+training OOF sigmoid,0.06725744865678451,0.24446253462503195

@@ -1,0 +1,459 @@
+{
+  "created_utc": "2026-12-08T22:39:36+00:00",
+  "config": {
+    "data_dir": "data\\raw",
+    "split_dir": "data\\splits",
+    "processed_dir": "data\\processed",
+    "out_dir": "outputs",
+    "artifact_dir": "artifacts",
+    "profile": "FULL",
+    "use_locked_choices": true,
+    "check_raw_shapes": true,
+    "search_iter_classification": 12,
+    "search_iter_regression": 8,
+    "n_bootstrap": 500,
+    "model_threads": 2,
+    "shap_background_rows": 200,
+    "shap_explain_split": "test",
+    "fidelity_rows": 40,
+    "run_shap": true,
+    "llm_provider": "ollama",
+    "llm_model": "qwen3.5:9b",
+    "llm_models": null,
+    "llm_active": null,
+    "llm_base_url": null,
+    "llm_people": "top5",
+    "llm_temperature": 0.0
+  },
+  "locked_choices": {
+    "classifier": "Histogram boosting",
+    "members": [
+      "Histogram boosting"
+    ],
+    "calibration": false,
+    "threshold": 0.09000000000000001,
+    "small_baseline_threshold": 0.09000000000000001,
+    "selection_metric": "validation average precision",
+    "seed": 606,
+    "used_locked_choices": true,
+    "fresh_selection": {
+      "classifier": "Histogram boosting",
+      "calibration": false,
+      "threshold": 0.09000000000000001,
+      "small_baseline_threshold": 0.09000000000000001
+    }
+  },
+  "cost_roles": {
+    "MAE-selected": "CatBoost | CV-MAE",
+    "RMSE-selected": "Extra Trees | CV-MAE"
+  },
+  "cost_fresh_selection": {
+    "MAE": "CatBoost | CV-MAE",
+    "RMSE": "Extra Trees | CV-MAE"
+  },
+  "threshold": 0.09000000000000001,
+  "data_sha256": {
+    "HC-252": "1c94c7bed6a8daa1808f623316a5b15ef7a3b577cbe605bf618dfedc229eb3f9",
+    "HC-257": "08d1ff01044982a24e3d5983f54a9b911749728d2bb79156aa6efd4700720c86"
+  },
+  "versions": {
+    "python": "3.13.9",
+    "pandas": "2.2.3",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.6.1",
+    "shap": "0.54.1",
+    "catboost": "1.2.10",
+    "lightgbm": "4.6.0",
+    "xgboost": "3.4.1"
+  },
+  "verification": [
+    {
+      "metric": "test_AUROC",
+      "reported": 0.7867,
+      "reproduced": 0.786684164330331,
+      "difference": -1.5835669669006514e-05,
+      "match": true
+    },
+    {
+      "metric": "test_AP",
+      "reported": 0.2765,
+      "reproduced": 0.27648293962553083,
+      "difference": -1.7060374469191064e-05,
+      "match": true
+    },
+    {
+      "metric": "test_Brier",
+      "reported": 0.0721,
+      "reproduced": 0.07212255549967658,
+      "difference": 2.2555499676585322e-05,
+      "match": true
+    },
+    {
+      "metric": "baseline_test_AUROC",
+      "reported": 0.7451,
+      "reproduced": 0.7450655736307936,
+      "difference": -3.4426369206363994e-05,
+      "match": true
+    },
+    {
+      "metric": "baseline_test_AP",
+      "reported": 0.2534,
+      "reproduced": 0.2533646855536204,
+      "difference": -3.5314446379608455e-05,
+      "match": true
+    },
+    {
+      "metric": "top10_cases",
+      "reported": 86.0,
+      "reproduced": 86.0,
+      "difference": 0.0,
+      "match": true
+    },
+    {
+      "metric": "top5_cases",
+      "reported": 50.0,
+      "reproduced": 50.0,
+      "difference": 0.0,
+      "match": true
+    },
+    {
+      "metric": "top20_cases",
+      "reported": 130.0,
+      "reproduced": 130.0,
+      "difference": 0.0,
+      "match": true
+    },
+    {
+      "metric": "threshold_flagged",
+      "reported": 841.0,
+      "reproduced": 841.0,
+      "difference": 0.0,
+      "match": true
+    },
+    {
+      "metric": "threshold_true_positives",
+      "reported": 164.0,
+      "reproduced": 164.0,
+      "difference": 0.0,
+      "match": true
+    },
+    {
+      "metric": "MAE_model_test_MAE",
+      "reported": 7496.9,
+      "reproduced": 7496.937335539269,
+      "difference": 0.03733553926940658,
+      "match": true
+    },
+    {
+      "metric": "RMSE_model_test_RMSE",
+      "reported": 22270.4,
+      "reproduced": 22270.411852586698,
+      "difference": 0.011852586696477374,
+      "match": true
+    },
+    {
+      "metric": "RMSE_model_total_ratio",
+      "reported": 1.033,
+      "reproduced": 1.0330760612012753,
+      "difference": 7.606120127534588e-05,
+      "match": true
+    },
+    {
+      "metric": "MAE_model_total_ratio",
+      "reported": 0.576,
+      "reproduced": 0.5759788407993588,
+      "difference": -2.1159200641163167e-05,
+      "match": true
+    }
+  ],
+  "notes": [
+    "Rows with split == 'train' carry in-sample predictions; use test rows for evaluation views.",
+    "Observed year-2 outcomes are retrospective evaluation data, not inputs to the model.",
+    "race_ethnicity_audit_only is for subgroup auditing; it is not a model input.",
+    "SHAP values describe the model's predictions, not causal effects."
+  ],
+  "files": [
+    {
+      "file": "_inventory.csv",
+      "rows": 41,
+      "columns": 4,
+      "description": ""
+    },
+    {
+      "file": "calibration_curve_test.csv",
+      "rows": 16,
+      "columns": 3,
+      "description": "Calibration curve, 8 quantile bins (test)"
+    },
+    {
+      "file": "capacity_curve_test.csv",
+      "rows": 200,
+      "columns": 7,
+      "description": "Capacity curve 1%..100% for model and baseline (test)"
+    },
+    {
+      "file": "capacity_test.csv",
+      "rows": 3,
+      "columns": 6,
+      "description": "Top 5/10/20% review-capacity results (test)"
+    },
+    {
+      "file": "category_value_labels.csv",
+      "rows": 242,
+      "columns": 6,
+      "description": "Official MEPS labels for every category code"
+    },
+    {
+      "file": "classification_bootstrap_CI.csv",
+      "rows": 9,
+      "columns": 4,
+      "description": "Household-bootstrap 95% intervals (test)"
+    },
+    {
+      "file": "classification_sensitivity.csv",
+      "rows": 3,
+      "columns": 19,
+      "description": "Weighted (LONGWT) and ALL5RDS sensitivity metrics"
+    },
+    {
+      "file": "classification_test.csv",
+      "rows": 3,
+      "columns": 20,
+      "description": "Held-out test metrics: selected model and baselines"
+    },
+    {
+      "file": "classification_tuning_summary.csv",
+      "rows": 7,
+      "columns": 9,
+      "description": "Training-CV results per model family"
+    },
+    {
+      "file": "classification_validation.csv",
+      "rows": 10,
+      "columns": 5,
+      "description": "Validation comparison used to select the classifier"
+    },
+    {
+      "file": "cohort_flow.csv",
+      "rows": 2,
+      "columns": 9,
+      "description": "Eligibility flow per panel (original -> final adults)"
+    },
+    {
+      "file": "confusion_matrix.csv",
+      "rows": 2,
+      "columns": 3,
+      "description": "Test confusion matrix at the locked threshold"
+    },
+    {
+      "file": "cost_decile_calibration_test.csv",
+      "rows": 20,
+      "columns": 6,
+      "description": "Mean predicted vs actual cost by predicted decile"
+    },
+    {
+      "file": "feature_dictionary.csv",
+      "rows": 30,
+      "columns": 7,
+      "description": "The 30 predictors: MEPS source, labels, treatment"
+    },
+    {
+      "file": "llm_checks_explained.csv",
+      "rows": 9,
+      "columns": 4,
+      "description": "Plain-language definition of every automatic check on the LLM notes"
+    },
+    {
+      "file": "llm_fidelity_summary.csv",
+      "rows": 1,
+      "columns": 17,
+      "description": "LLM narrative checks: JSON, risk number, polarity, coverage"
+    },
+    {
+      "file": "llm_model_comparison.csv",
+      "rows": 1,
+      "columns": 19,
+      "description": "Every LLM that ran, ranked by fidelity, with speed"
+    },
+    {
+      "file": "llm_model_comparison_50people.csv",
+      "rows": 3,
+      "columns": 15,
+      "description": ""
+    },
+    {
+      "file": "llm_model_comparison_readable.csv",
+      "rows": 1,
+      "columns": 15,
+      "description": "Same comparison with plain-language column names"
+    },
+    {
+      "file": "llm_narratives_all_models.csv",
+      "rows": 1620,
+      "columns": 23,
+      "description": "LLM notes from every model that ran (column 'model')"
+    },
+    {
+      "file": "llm_narratives_risk.csv",
+      "rows": 1620,
+      "columns": 23,
+      "description": "Plain-language LLM note per prioritized person, with fidelity checks"
+    },
+    {
+      "file": "persons.csv",
+      "rows": 13592,
+      "columns": 43,
+      "description": "One row per eligible adult: attributes, risk/cost predictions, ranks, outcomes"
+    },
+    {
+      "file": "pr_curve_test.csv",
+      "rows": 5111,
+      "columns": 4,
+      "description": "Precision-recall curve points (test)"
+    },
+    {
+      "file": "regression_bootstrap_CI.csv",
+      "rows": 10,
+      "columns": 5,
+      "description": "Household-bootstrap 95% intervals for cost metrics"
+    },
+    {
+      "file": "regression_test.csv",
+      "rows": 5,
+      "columns": 8,
+      "description": "Held-out cost metrics for both selected models and baselines"
+    },
+    {
+      "file": "regression_validation.csv",
+      "rows": 15,
+      "columns": 10,
+      "description": "Validation comparison of cost models and baselines"
+    },
+    {
+      "file": "regression_weighted_test.csv",
+      "rows": 2,
+      "columns": 7,
+      "description": "LONGWT-weighted cost metrics"
+    },
+    {
+      "file": "roc_curve_test.csv",
+      "rows": 939,
+      "columns": 4,
+      "description": "ROC curve points (test)"
+    },
+    {
+      "file": "shap_fidelity.csv",
+      "rows": 12,
+      "columns": 5,
+      "description": "SHAP additivity, stability and permutation-agreement checks"
+    },
+    {
+      "file": "shap_global_cost_mae.csv",
+      "rows": 30,
+      "columns": 8,
+      "description": "Global SHAP importance for cost_mae"
+    },
+    {
+      "file": "shap_global_cost_rmse.csv",
+      "rows": 30,
+      "columns": 8,
+      "description": "Global SHAP importance for cost_rmse"
+    },
+    {
+      "file": "shap_global_risk.csv",
+      "rows": 30,
+      "columns": 8,
+      "description": "Global SHAP importance for risk"
+    },
+    {
+      "file": "shap_local_cost_mae.csv",
+      "rows": 80820,
+      "columns": 7,
+      "description": "Per-person, per-feature SHAP contributions (long) for cost_mae"
+    },
+    {
+      "file": "shap_local_cost_rmse.csv",
+      "rows": 80820,
+      "columns": 7,
+      "description": "Per-person, per-feature SHAP contributions (long) for cost_rmse"
+    },
+    {
+      "file": "shap_local_risk.csv",
+      "rows": 80820,
+      "columns": 8,
+      "description": "Per-person, per-feature SHAP contributions (long) for risk"
+    },
+    {
+      "file": "shap_reasons_cost_mae.csv",
+      "rows": 2694,
+      "columns": 10,
+      "description": "Top raising/lowering factors per person, as text (LLM input) for cost_mae"
+    },
+    {
+      "file": "shap_reasons_cost_rmse.csv",
+      "rows": 2694,
+      "columns": 10,
+      "description": "Top raising/lowering factors per person, as text (LLM input) for cost_rmse"
+    },
+    {
+      "file": "shap_reasons_risk.csv",
+      "rows": 2694,
+      "columns": 10,
+      "description": "Top raising/lowering factors per person, as text (LLM input) for risk"
+    },
+    {
+      "file": "spending_concentration_test.csv",
+      "rows": 200,
+      "columns": 4,
+      "description": "Share of actual spending captured by top-ranked adults"
+    },
+    {
+      "file": "split_summary.csv",
+      "rows": 3,
+      "columns": 8,
+      "description": "Train/validation/test sizes, households and case rates"
+    },
+    {
+      "file": "subgroup_test.csv",
+      "rows": 13,
+      "columns": 12,
+      "description": "Subgroup metrics (sex, race/ethnicity, panel, age group)"
+    },
+    {
+      "file": "threshold_curve_test_descriptive.csv",
+      "rows": 160,
+      "columns": 7,
+      "description": "Same grid on test; descriptive only, never for selection"
+    },
+    {
+      "file": "top50_difference_ci_test.csv",
+      "rows": 1,
+      "columns": 8,
+      "description": "Top-50: model-minus-baseline gap with household-bootstrap 95% interval"
+    },
+    {
+      "file": "top50_overlap_test.csv",
+      "rows": 3,
+      "columns": 5,
+      "description": "Top-50 lists: who is on both lists, only the model's, only the baseline's"
+    },
+    {
+      "file": "top50_review_test.csv",
+      "rows": 3,
+      "columns": 7,
+      "description": "Top-50 review list: model vs simple baseline vs random picks (test)"
+    },
+    {
+      "file": "top_k_sensitivity_test.csv",
+      "rows": 5,
+      "columns": 9,
+      "description": "Same comparison for list sizes 25, 50, 100, 135 (top 5%) and 270 (top 10%)"
+    },
+    {
+      "file": "validation_thresholds.csv",
+      "rows": 160,
+      "columns": 7,
+      "description": "Threshold grid on validation (used to lock 0.09)"
+    }
+  ]
+}

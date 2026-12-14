@@ -1,0 +1,6 @@
+List size,Which share of the test set,Model: hospitalized,Baseline: hospitalized,Random: hospitalized (expected),Model minus baseline (people),95% interval low,95% interval high,Interval includes 0
+25,top 0.9%,12,13,2.2,-1,-7.0,6.0,True
+50,top 1.9%,24,20,4.4,4,-4.0,11.0,True
+100,top 3.7%,39,35,8.9,4,-7.0,13.0,True
+135,top 5.0%,50,45,12.0,5,-6.0,17.0,True
+270,top 10.0%,86,81,24.0,5,-7.0,18.0,True

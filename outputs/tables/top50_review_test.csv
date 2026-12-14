@@ -1,0 +1,4 @@
+Review list,People reviewed,Hospitalized next year (count),Hit rate (% of the list),Share of all 239 hospitalized people found (%),Times better than random,How to read it
+Model's top 50 (Histogram boosting),50,24.0,48.0,10.0,5.4,24 of the 50 highest-ranked people were hospitalized the next year
+Simple baseline's top 50,50,20.0,40.0,8.4,4.5,"20 of the 50 highest-ranked people by the simple 3-variable model (age, prior hospital stays, prior spending) were hospitalized"
+50 people picked at random (expected),50,4.4,8.9,1.9,1.0,"No model: about 4.4 would be hospitalized by chance (95% range 1 to 9), because 8.9% of all test adults were"

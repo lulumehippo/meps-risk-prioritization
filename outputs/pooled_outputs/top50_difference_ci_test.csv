@@ -1,0 +1,2 @@
+Comparison,Observed difference (people),95% interval low,95% interval high,Share of resamples where the model is ahead (%),Share where the two lists tie (%),Resamples,How to read it
+Hospitalized people in the model's top 50 minus the baseline's top 50,4,-4.0,11.0,76.1,7.4,2000,"The interval includes 0, so with one test set we cannot say the model's list is really better than the baseline's; the gap could be luck."

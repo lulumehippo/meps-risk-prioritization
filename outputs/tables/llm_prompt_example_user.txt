@@ -1,0 +1,12 @@
+Predicted probability of a hospital stay next year: 61.2%
+Average reference risk (training background): 7.6%
+Rank: 1 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $38,737
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 3: +8.2 pp
+RAISES  Prior-year total expenditure = $28,844: +7.0 pp
+RAISES  Prior-year hospital discharges = 2: +6.7 pp
+RAISES  Emphysema = Yes: +5.8 pp
+LOWERS  Sex = Male: -1.2 pp
+LOWERS  Cancer = No: -0.4 pp

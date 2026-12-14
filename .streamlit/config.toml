@@ -1,0 +1,10 @@
+[theme]
+# Light theme on purpose: it matches the presentation screenshots and is easier to read on a projector.
+base = "light"
+primaryColor = "#028090"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4FAF9"
+textColor = "#16262A"
+
+[browser]
+gatherUsageStats = false

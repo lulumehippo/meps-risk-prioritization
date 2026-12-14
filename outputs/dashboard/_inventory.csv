@@ -1,0 +1,48 @@
+file,rows,columns,description
+_inventory.csv,41,4,
+calibration_curve_test.csv,16,3,"Calibration curve, 8 quantile bins (test)"
+capacity_curve_test.csv,200,7,Capacity curve 1%..100% for model and baseline (test)
+capacity_test.csv,3,6,Top 5/10/20% review-capacity results (test)
+category_value_labels.csv,242,6,Official MEPS labels for every category code
+classification_bootstrap_CI.csv,9,4,Household-bootstrap 95% intervals (test)
+classification_sensitivity.csv,3,19,Weighted (LONGWT) and ALL5RDS sensitivity metrics
+classification_test.csv,3,20,Held-out test metrics: selected model and baselines
+classification_tuning_summary.csv,7,9,Training-CV results per model family
+classification_validation.csv,10,5,Validation comparison used to select the classifier
+cohort_flow.csv,2,9,Eligibility flow per panel (original -> final adults)
+confusion_matrix.csv,2,3,Test confusion matrix at the locked threshold
+cost_decile_calibration_test.csv,20,6,Mean predicted vs actual cost by predicted decile
+feature_dictionary.csv,30,7,"The 30 predictors: MEPS source, labels, treatment"
+llm_checks_explained.csv,9,4,Plain-language definition of every automatic check on the LLM notes
+llm_fidelity_summary.csv,1,17,"LLM narrative checks: JSON, risk number, polarity, coverage"
+llm_model_comparison.csv,1,19,"Every LLM that ran, ranked by fidelity, with speed"
+llm_model_comparison_50people.csv,3,15,
+llm_model_comparison_readable.csv,1,15,Same comparison with plain-language column names
+llm_narratives_all_models.csv,1620,23,LLM notes from every model that ran (column 'model')
+llm_narratives_risk.csv,1620,23,"Plain-language LLM note per prioritized person, with fidelity checks"
+persons.csv,13592,43,"One row per eligible adult: attributes, risk/cost predictions, ranks, outcomes"
+pr_curve_test.csv,5111,4,Precision-recall curve points (test)
+regression_bootstrap_CI.csv,10,5,Household-bootstrap 95% intervals for cost metrics
+regression_test.csv,5,8,Held-out cost metrics for both selected models and baselines
+regression_validation.csv,15,10,Validation comparison of cost models and baselines
+regression_weighted_test.csv,2,7,LONGWT-weighted cost metrics
+roc_curve_test.csv,939,4,ROC curve points (test)
+shap_fidelity.csv,12,5,"SHAP additivity, stability and permutation-agreement checks"
+shap_global_cost_mae.csv,30,8,Global SHAP importance for cost_mae
+shap_global_cost_rmse.csv,30,8,Global SHAP importance for cost_rmse
+shap_global_risk.csv,30,8,Global SHAP importance for risk
+shap_local_cost_mae.csv,80820,7,"Per-person, per-feature SHAP contributions (long) for cost_mae"
+shap_local_cost_rmse.csv,80820,7,"Per-person, per-feature SHAP contributions (long) for cost_rmse"
+shap_local_risk.csv,80820,8,"Per-person, per-feature SHAP contributions (long) for risk"
+shap_reasons_cost_mae.csv,2694,10,"Top raising/lowering factors per person, as text (LLM input) for cost_mae"
+shap_reasons_cost_rmse.csv,2694,10,"Top raising/lowering factors per person, as text (LLM input) for cost_rmse"
+shap_reasons_risk.csv,2694,10,"Top raising/lowering factors per person, as text (LLM input) for risk"
+spending_concentration_test.csv,200,4,Share of actual spending captured by top-ranked adults
+split_summary.csv,3,8,"Train/validation/test sizes, households and case rates"
+subgroup_test.csv,13,12,"Subgroup metrics (sex, race/ethnicity, panel, age group)"
+threshold_curve_test_descriptive.csv,160,7,"Same grid on test; descriptive only, never for selection"
+top50_difference_ci_test.csv,1,8,Top-50: model-minus-baseline gap with household-bootstrap 95% interval
+top50_overlap_test.csv,3,5,"Top-50 lists: who is on both lists, only the model's, only the baseline's"
+top50_review_test.csv,3,7,Top-50 review list: model vs simple baseline vs random picks (test)
+top_k_sensitivity_test.csv,5,9,"Same comparison for list sizes 25, 50, 100, 135 (top 5%) and 270 (top 10%)"
+validation_thresholds.csv,160,7,Threshold grid on validation (used to lock 0.09)

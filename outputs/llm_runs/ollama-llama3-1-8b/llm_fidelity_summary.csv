@@ -1,0 +1,2 @@
+provider,model,narratives,passed_all_rate,passed_core_rate,text_names_top3_rate,json_valid_rate,risk_number_correct_rate,notes_with_polarity_error,notes_with_unknown_factor,notes_with_name_format_slip,top3_coverage_rate,causal_language_notes,first_try_pass_rate,retried,median_seconds_per_note,mean_words
+ollama,llama3.1:8b,135,0.7851851851851852,0.9333333333333333,0.8222222222222222,1.0,0.9925925925925926,0,0,0,1.0,9,0.8444444444444444,21,0.0,72.14814814814815

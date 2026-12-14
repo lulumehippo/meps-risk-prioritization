@@ -1,0 +1,21 @@
+# Raw MEPS files are large and downloaded automatically
+data/raw/*
+!data/raw/.gitkeep
+data/processed/
+
+# Fitted models and search checkpoints (regenerate with run_pipeline.py)
+artifacts/
+
+# Real survey IDs: never commit
+outputs/private/
+
+# Smoke-test files
+tests/_synthetic/
+
+# Python / editors
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,601 @@
+person_id,rank,risk_percent,provider,model,narrative,review_focus,stated_risk_percent,factors_mentioned,facts_given,retried,seconds,json_valid,risk_number_correct,unknown_factors,polarity_errors,name_format_slips,top3_raising_covered,text_names_top3,causal_language,passed_core,passed_all,problems,text_missing_factors
+P02428,1,61.2,ollama,gemma3:12b,"This person has a predicted 61.2% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6% for people in a similar group. The model also predicts substantial healthcare spending of $38,737. Several factors increased the predicted risk. Being male and not having cancer slightly lowered the predicted risk.","A care manager could initially review the person's recent emergency room visits, prior-year healthcare spending, and hospital discharge history to understand the patterns of care.",61.2,"[{""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Sex"", ""direction"": ""lowers""}, {""feature"": ""Cancer"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 61.2%
+Average reference risk (training background): 7.6%
+Rank: 1 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $38,737
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 3: +8.2 pp
+RAISES  Prior-year total expenditure = $28,844: +7.0 pp
+RAISES  Prior-year hospital discharges = 2: +6.7 pp
+RAISES  Emphysema = Yes: +5.8 pp
+LOWERS  Sex = Male: -1.2 pp
+LOWERS  Cancer = No: -0.4 pp",True,76.02,True,True,0,0,0,True,True,False,True,True,,
+P10892,2,57.3,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 57.3%, which is significantly higher than the average risk of 7.6% for people in a similar group. Their predicted healthcare spending next year is also very high, at $61,094. The model indicates several factors increased their risk, while a few lowered it. This person's risk score places them among the highest in the group being reviewed.",A care manager could initially review the person's prior-year emergency visits and total healthcare expenditure to understand recent utilization patterns.,57.3,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health"", ""direction"": ""raises""}, {""feature"": ""Emphysema"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""lowers""}, {""feature"": ""Sex"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 57.3%
+Average reference risk (training background): 7.6%
+Rank: 2 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $61,094
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $63,264: +10.8 pp
+RAISES  Prior-year emergency visits = 1: +9.3 pp
+RAISES  Perceived physical health = Fair: +4.9 pp
+RAISES  Emphysema = Yes: +4.5 pp
+LOWERS  Age at year-1 end = 58: -2.0 pp
+LOWERS  Sex = Male: -1.6 pp",False,36.9,True,True,0,0,0,True,False,False,True,False,name these factors in plain words in the summary itself: Perceived physical health,Perceived physical health
+P13189,3,56.3,ollama,gemma3:12b,"This person has a predicted 56.3% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. Their predicted healthcare spending next year is also very high, at $52,070. Several factors increased their predicted risk, including high prior-year healthcare spending, emergency visits, and hospital discharges. Their sex and lack of cancer diagnosis slightly lowered the predicted risk.",A care manager could initially review the person's prior-year emergency visits and hospital discharges to understand recent healthcare utilization.,56.3,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health"", ""direction"": ""raises""}, {""feature"": ""Sex"", ""direction"": ""lowers""}, {""feature"": ""Cancer"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 56.3%
+Average reference risk (training background): 7.6%
+Rank: 3 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $52,070
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $75,465: +10.8 pp
+RAISES  Prior-year emergency visits = 2: +10.7 pp
+RAISES  Prior-year hospital discharges = 3: +6.0 pp
+RAISES  Perceived physical health = Fair: +4.1 pp
+LOWERS  Sex = Male: -1.3 pp
+LOWERS  Cancer = No: -0.4 pp",False,18.2,True,True,0,0,0,True,True,False,True,True,,
+P09309,4,54.4,ollama,gemma3:12b,"This person has a predicted 54.4% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. The model also predicts substantial healthcare spending. Several factors increased the predicted risk, including older age, high prior-year healthcare costs, emergency room visits, and hospital discharges. A few factors lowered the risk, such as excellent perceived mental health and being male.",A care manager could initially review the person's prior-year emergency room visits and hospital discharges to understand recent healthcare utilization.,54.4,"[{""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Perceived mental health"", ""direction"": ""lowers""}, {""feature"": ""Sex"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 54.4%
+Average reference risk (training background): 7.6%
+Rank: 4 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $43,458
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Age at year-1 end = 85: +10.2 pp
+RAISES  Prior-year total expenditure = $58,094: +9.8 pp
+RAISES  Prior-year emergency visits = 1: +7.8 pp
+RAISES  Prior-year hospital discharges = 2: +4.2 pp
+LOWERS  Perceived mental health = Excellent: -1.1 pp
+LOWERS  Sex = Male: -1.0 pp",False,17.66,True,True,0,0,0,True,True,False,True,True,,
+P11859,5,54.1,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 54.1%, which is significantly higher than the average risk of 7.6% for people in a similar group. Several factors increased this predicted risk, including high prior-year healthcare spending, emergency visits, and hospital discharges, as well as their age. A lower risk was associated with being male and not having other heart disease. This ranking places them as the 5th highest risk out of 2694 people being reviewed.",A care manager could initially review the person's prior-year emergency visits and hospital discharges to understand recent healthcare utilization patterns.,54.1,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Sex"", ""direction"": ""lowers""}, {""feature"": ""Other heart disease"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 54.1%
+Average reference risk (training background): 7.6%
+Rank: 5 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $66,118
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $69,228: +8.0 pp
+RAISES  Prior-year emergency visits = 2: +7.4 pp
+RAISES  Prior-year hospital discharges = 2: +5.9 pp
+RAISES  Age at year-1 end = 78: +4.3 pp
+LOWERS  Sex = Male: -0.9 pp
+LOWERS  Other heart disease = No: -0.4 pp",False,17.78,True,True,0,0,0,True,True,False,True,True,,
+P11167,6,53.2,ollama,gemma3:12b,"This person has a predicted 53.2% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6% for people in similar situations. Their predicted healthcare spending is also very high at $28,123. Several factors increased their risk, including older age, multiple emergency room visits in the past year, high healthcare spending last year, and a cancer diagnosis. A higher income and a smaller family size slightly lowered the predicted risk.",A care manager could initially review the person's recent emergency room visits to understand the circumstances surrounding those events.,53.2,"[{""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Cancer"", ""direction"": ""raises""}, {""feature"": ""Family income vs poverty line"", ""direction"": ""lowers""}, {""feature"": ""Year-1 family size"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 53.2%
+Average reference risk (training background): 7.6%
+Rank: 6 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $28,123
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Age at year-1 end = 85: +10.1 pp
+RAISES  Prior-year emergency visits = 3: +6.7 pp
+RAISES  Prior-year total expenditure = $19,379: +4.5 pp
+RAISES  Cancer = Yes: +4.2 pp
+LOWERS  Family income vs poverty line = High income: -0.9 pp
+LOWERS  Year-1 family size = 2: -0.3 pp",False,17.38,True,True,0,0,0,True,True,False,True,True,,
+P01678,7,53.2,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 53.2%, which is significantly higher than the average risk of 7.6% for people in a similar group. Their predicted healthcare spending next year is also very high, at $71,667. The model ranks them as the 7th highest risk out of 2694 people being reviewed. Several factors increased their predicted risk, while a few lowered it.",A care manager could initially review the person's prior emergency room visits and hospital discharges to understand recent healthcare utilization.,53.2,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Emphysema"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Sex"", ""direction"": ""lowers""}, {""feature"": ""Prior-year prescriptions incl. refills"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 53.2%
+Average reference risk (training background): 7.6%
+Rank: 7 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $71,667
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $350,427: +9.4 pp
+RAISES  Prior-year emergency visits = 3: +6.8 pp
+RAISES  Emphysema = Yes: +5.6 pp
+RAISES  Prior-year hospital discharges = 5: +5.0 pp
+LOWERS  Sex = Male: -1.0 pp
+LOWERS  Prior-year prescriptions incl. refills = 4: -0.2 pp",False,17.6,True,True,0,0,0,True,False,False,True,False,"name these factors in plain words in the summary itself: Prior-year total expenditure, Emphysema",Prior-year total expenditure; Emphysema
+P05665,8,51.5,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 51.5%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also very high, at $50,539. Several factors increased their predicted risk, while a few lowered it. This person's risk is high enough to place them among the highest risk individuals in this review pool.",A care manager could initially review the person's prior emergency room visits and hospital discharges to understand recent healthcare utilization.,51.5,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""High blood pressure"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""lowers""}, {""feature"": ""Cancer"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 51.5%
+Average reference risk (training background): 7.6%
+Rank: 8 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $50,539
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $53,327: +10.8 pp
+RAISES  Prior-year emergency visits = 4: +8.9 pp
+RAISES  Prior-year hospital discharges = 2: +5.5 pp
+RAISES  High blood pressure = Yes: +3.6 pp
+LOWERS  Age at year-1 end = 60: -0.8 pp
+LOWERS  Cancer = No: -0.5 pp",False,17.86,True,True,0,0,0,True,False,False,True,False,name these factors in plain words in the summary itself: Prior-year total expenditure,Prior-year total expenditure
+P03660,9,51.5,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 51.5%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also very high, at $73,085. Several factors increased their predicted risk, while a few lowered it. This person's risk score places them among the highest in the group being reviewed.",A care manager could initially review the person's prior-year emergency visits and hospital discharges to understand recent healthcare utilization.,51.5,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""High blood pressure"", ""direction"": ""lowers""}, {""feature"": ""Sex"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 51.5%
+Average reference risk (training background): 7.6%
+Rank: 9 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $73,085
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $149,196: +7.6 pp
+RAISES  Age at year-1 end = 80: +7.4 pp
+RAISES  Prior-year emergency visits = 1: +4.6 pp
+RAISES  Prior-year hospital discharges = 3: +4.4 pp
+LOWERS  High blood pressure = No: -1.9 pp
+LOWERS  Sex = Male: -1.1 pp",False,17.52,True,True,0,0,0,True,False,False,True,False,"name these factors in plain words in the summary itself: Prior-year total expenditure, Age at year-1 end",Prior-year total expenditure; Age at year-1 end
+P00728,10,51.0,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 51.0%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also quite high, at $32,507. Several factors increased their predicted risk, while a few lowered it. This person ranks 10th out of 2694 people in this review, indicating a relatively high risk level.",A care manager could initially review the person's prior-year emergency visits and hospital discharges to understand recent healthcare utilization.,51.0,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Sex"", ""direction"": ""lowers""}, {""feature"": ""Cancer"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 51.0%
+Average reference risk (training background): 7.6%
+Rank: 10 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $32,507
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $57,861: +10.0 pp
+RAISES  Prior-year emergency visits = 2: +8.6 pp
+RAISES  Age at year-1 end = 77: +5.6 pp
+RAISES  Prior-year hospital discharges = 3: +5.0 pp
+LOWERS  Sex = Male: -1.2 pp
+LOWERS  Cancer = No: -0.6 pp",False,17.58,True,True,0,0,0,True,False,False,True,False,"name these factors in plain words in the summary itself: Prior-year total expenditure, Age at year-1 end",Prior-year total expenditure; Age at year-1 end
+P09599,11,50.8,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 50.8%, which is significantly higher than the average risk of 7.6% for people in similar situations. Several factors increased this predicted risk, including recent emergency room visits, high prior-year healthcare spending, and prior hospital discharges. Having emphysema also increased the predicted risk, while age and the number of office-based visits lowered it slightly. This person’s rank is 11 out of 2694 people in the review pool, indicating a relatively high risk.",A care manager could initially review the person's recent emergency room visits and hospital discharge history to understand the patterns of care.,50.8,"[{""feature"": ""Prior-year emergency visits = 2"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure = $58,780"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges = 2"", ""direction"": ""raises""}, {""feature"": ""Emphysema = Yes"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end = 57"", ""direction"": ""lowers""}, {""feature"": ""Prior-year office-based visits = 3"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 50.8%
+Average reference risk (training background): 7.6%
+Rank: 11 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $41,011
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 2: +10.2 pp
+RAISES  Prior-year total expenditure = $58,780: +9.3 pp
+RAISES  Prior-year hospital discharges = 2: +5.9 pp
+RAISES  Emphysema = Yes: +5.6 pp
+LOWERS  Age at year-1 end = 57: -1.6 pp
+LOWERS  Prior-year office-based visits = 3: -1.3 pp",True,40.56,True,True,0,0,6,True,True,False,True,True,,
+P13238,12,50.1,ollama,gemma3:12b,"This person has a predicted 50.1% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. The model estimates their healthcare spending next year will be $55,266. Several factors increased their predicted risk, including high prior-year healthcare spending, multiple emergency visits and hospital discharges, and a self-reported fair physical health. Their age and sex lowered the predicted risk somewhat.",A care manager could initially review the person's prior hospital and emergency room use to understand recent healthcare utilization patterns.,50.1,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""lowers""}, {""feature"": ""Sex"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 50.1%
+Average reference risk (training background): 7.6%
+Rank: 12 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $55,266
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $105,278: +9.5 pp
+RAISES  Prior-year emergency visits = 3: +9.1 pp
+RAISES  Prior-year hospital discharges = 3: +5.0 pp
+RAISES  Perceived physical health = Fair: +4.8 pp
+LOWERS  Age at year-1 end = 44: -3.0 pp
+LOWERS  Sex = Male: -1.6 pp",False,17.46,True,True,0,0,0,True,True,False,True,True,,
+P13015,13,49.5,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 49.5%, which is significantly higher than the average risk of 7.6% for people in similar situations. The model indicates several factors increased this risk, while a few decreased it. This person's predicted healthcare spending next year is also very high, at nearly $50,000.",A care manager could initially review the person's history of emergency visits and hospital discharges to understand recent healthcare utilization.,49.5,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""High blood pressure"", ""direction"": ""raises""}, {""feature"": ""Sex"", ""direction"": ""lowers""}, {""feature"": ""Cancer"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 49.5%
+Average reference risk (training background): 7.6%
+Rank: 13 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $49,979
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $65,577: +9.9 pp
+RAISES  Prior-year emergency visits = 1: +6.7 pp
+RAISES  Prior-year hospital discharges = 3: +5.9 pp
+RAISES  High blood pressure = Yes: +3.9 pp
+LOWERS  Sex = Male: -1.2 pp
+LOWERS  Cancer = No: -0.5 pp",False,16.22,True,True,0,0,0,True,False,False,True,False,name these factors in plain words in the summary itself: Prior-year total expenditure,Prior-year total expenditure
+P08018,14,49.5,ollama,gemma3:12b,"This person has a predicted 49.5% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. The model also predicts substantial healthcare spending. Several factors increased the predicted risk, including older age, multiple emergency visits last year, high prior-year healthcare spending, and a specific type of insurance coverage. Prior dental visits and being male slightly lowered the predicted risk.",A care manager could initially review the person's emergency room visits from the past year to understand the circumstances surrounding those visits.,49.5,"[{""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Insurance coverage"", ""direction"": ""raises""}, {""feature"": ""Prior-year dental visits"", ""direction"": ""lowers""}, {""feature"": ""Sex"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 49.5%
+Average reference risk (training background): 7.6%
+Rank: 14 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $45,108
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Age at year-1 end = 85: +10.8 pp
+RAISES  Prior-year emergency visits = 2: +7.3 pp
+RAISES  Prior-year total expenditure = $36,244: +4.5 pp
+RAISES  Insurance coverage = 65+ edited medicare and oth pub only: +4.1 pp
+LOWERS  Prior-year dental visits = 6: -2.4 pp
+LOWERS  Sex = Male: -0.9 pp",False,17.24,True,True,0,0,0,True,True,False,True,True,,
+P06444,15,49.3,ollama,gemma3:12b,"This person has a predicted 49.3% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6% for people in similar situations. Their risk is higher than 15 out of 2694 people in this review. The model also predicts a high level of healthcare spending next year. Several factors increased their predicted risk, while a couple of factors decreased it.",A care manager could initially review the person's emergency room visits from the past year to understand the circumstances surrounding those visits.,49.3,"[{""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Cancer"", ""direction"": ""raises""}, {""feature"": ""Other heart disease"", ""direction"": ""lowers""}, {""feature"": ""Arthritis"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 49.3%
+Average reference risk (training background): 7.6%
+Rank: 15 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $11,413
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Age at year-1 end = 85: +10.4 pp
+RAISES  Prior-year emergency visits = 1: +7.4 pp
+RAISES  Prior-year total expenditure = $8,381: +4.8 pp
+RAISES  Cancer = Yes: +3.9 pp
+LOWERS  Other heart disease = No: -0.4 pp
+LOWERS  Arthritis = No: -0.3 pp",False,17.14,True,True,0,0,0,True,False,False,True,False,name these factors in plain words in the summary itself: Age at year-1 end,Age at year-1 end
+P10322,16,49.2,ollama,gemma3:12b,"This person has a predicted 49.2% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. The model indicates several factors increased this predicted risk. The predicted healthcare spending for this person next year is also quite high at $20,049.",A care manager could initially review the person's recent emergency room visits and hospital discharge history to understand the patterns of care.,49.2,"[{""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Insurance coverage"", ""direction"": ""raises""}]","Predicted probability of a hospital stay next year: 49.2%
+Average reference risk (training background): 7.6%
+Rank: 16 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $20,049
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 1: +6.9 pp
+RAISES  Prior-year total expenditure = $30,790: +6.6 pp
+RAISES  Insurance coverage = 65+ edited medicare and oth pub only: +5.0 pp
+RAISES  Prior-year hospital discharges = 2: +4.9 pp
+LOWERS  Sex = Male: -1.0 pp
+LOWERS  Cancer = No: -0.5 pp",True,30.03,True,True,0,0,0,True,False,False,True,False,"name these factors in plain words in the summary itself: Prior-year total expenditure, Insurance coverage",Prior-year total expenditure; Insurance coverage
+P09424,17,48.7,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 48.7%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also quite high at $29,154. Several factors increased their predicted risk, including their age, a diagnosis of emphysema, coronary heart disease, and prior healthcare spending. A few factors lowered the risk, such as having no emergency visits last year and a diagnosis of high cholesterol.",A care manager could initially review the person's history of emphysema and coronary heart disease to understand the context of these diagnoses.,48.7,"[{""feature"": ""Age at year-1 end = 77"", ""direction"": ""raises""}, {""feature"": ""Emphysema = Yes"", ""direction"": ""raises""}, {""feature"": ""Coronary heart disease = Yes"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure = $22,542"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits = 0"", ""direction"": ""lowers""}, {""feature"": ""High cholesterol = Yes"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 48.7%
+Average reference risk (training background): 7.6%
+Rank: 17 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $29,154
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Age at year-1 end = 77: +5.9 pp
+RAISES  Emphysema = Yes: +4.6 pp
+RAISES  Coronary heart disease = Yes: +3.9 pp
+RAISES  Prior-year total expenditure = $22,542: +3.7 pp
+LOWERS  Prior-year emergency visits = 0: -1.5 pp
+LOWERS  High cholesterol = Yes: -0.1 pp",True,37.15,True,True,0,0,6,True,True,False,True,True,,
+P02679,18,48.0,ollama,gemma3:12b,"This person has a predicted 48.0% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6% for people in similar situations. The model also predicts substantial healthcare spending of $40,202. Several factors increased the predicted risk, including high prior-year healthcare spending, emergency room visits, a diagnosis of emphysema, and age. Being male and not having cancer slightly lowered the predicted risk.",A care manager could initially review the person's prior-year healthcare spending and emergency room visits to understand the patterns of care.,48.0,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Emphysema"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Sex"", ""direction"": ""lowers""}, {""feature"": ""Cancer"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 48.0%
+Average reference risk (training background): 7.6%
+Rank: 18 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $40,202
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $68,957: +8.5 pp
+RAISES  Prior-year emergency visits = 1: +6.5 pp
+RAISES  Emphysema = Yes: +5.0 pp
+RAISES  Age at year-1 end = 74: +4.3 pp
+LOWERS  Sex = Male: -1.2 pp
+LOWERS  Cancer = No: -0.5 pp",False,17.55,True,True,0,0,0,True,True,False,True,True,,
+P04142,19,47.9,ollama,gemma3:12b,"This person has a predicted 47.9% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. Their predicted healthcare spending is also quite high at $31,195. Several factors increased their predicted risk, including prior-year emergency visits, prior-year total expenditure, and insurance coverage. One factor lowered the predicted risk slightly.",A care manager could initially review the person's recent emergency room visits to understand the circumstances surrounding those visits.,47.9,"[{""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Insurance coverage"", ""direction"": ""raises""}]","Predicted probability of a hospital stay next year: 47.9%
+Average reference risk (training background): 7.6%
+Rank: 19 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $31,195
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 1: +6.6 pp
+RAISES  Prior-year total expenditure = $36,597: +6.4 pp
+RAISES  Insurance coverage = 65+ edited medicare and oth pub only: +4.3 pp
+RAISES  Perceived physical health = Fair: +4.1 pp
+LOWERS  Census region = West: -1.1 pp
+LOWERS  Arthritis = No: -0.4 pp",True,32.68,True,True,0,0,0,True,True,False,True,True,,
+P03000,20,47.4,ollama,gemma3:12b,"This person has a predicted 47.4% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. Their predicted healthcare spending next year is also quite high, at $27,448. The model places them at a relatively high risk level, ranking 20th out of 2694 people. Several factors increased their predicted risk, while a few lowered it.",A care manager could initially review the person's prior emergency room visits to understand the circumstances surrounding those events.,47.4,"[{""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Cancer"", ""direction"": ""raises""}]","Predicted probability of a hospital stay next year: 47.4%
+Average reference risk (training background): 7.6%
+Rank: 20 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $27,448
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 1: +8.8 pp
+RAISES  Prior-year total expenditure = $9,576: +5.7 pp
+RAISES  Cancer = Yes: +5.1 pp
+RAISES  Emphysema = Yes: +4.7 pp
+LOWERS  Age at year-1 end = 52: -1.9 pp
+LOWERS  Sex = Male: -1.2 pp",True,32.0,True,True,0,0,0,True,False,False,True,False,"name these factors in plain words in the summary itself: Prior-year total expenditure, Cancer",Prior-year total expenditure; Cancer
+P11567,21,46.4,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 46.4%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also very high, at $64,665. Several factors increased their predicted risk, while a few lowered it. This person ranks 21st out of 2694 people in this review, indicating a relatively high risk level.",A care manager could initially review the person's prior-year emergency visits and total healthcare expenditure to understand recent utilization patterns.,46.4,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health"", ""direction"": ""raises""}, {""feature"": ""High blood pressure"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""lowers""}, {""feature"": ""Cancer"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 46.4%
+Average reference risk (training background): 7.6%
+Rank: 21 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $64,665
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $61,992: +9.9 pp
+RAISES  Prior-year emergency visits = 1: +9.3 pp
+RAISES  Perceived physical health = Fair: +3.8 pp
+RAISES  High blood pressure = Yes: +3.0 pp
+LOWERS  Age at year-1 end = 52: -2.9 pp
+LOWERS  Cancer = No: -0.4 pp",False,18.43,True,True,0,0,0,True,False,False,True,False,name these factors in plain words in the summary itself: Perceived physical health,Perceived physical health
+P07885,22,45.9,ollama,gemma3:12b,"This person has a predicted 45.9% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. Their predicted healthcare spending is also very high at $52,312. The model indicates their past healthcare use, including emergency visits and hospital discharges, are major contributors to this elevated risk. While a higher family income and being male slightly lower the risk, the overall predicted risk remains high.",A care manager should first review the person's prior emergency room visits and hospital discharges to understand the patterns of care.,45.9,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Emphysema"", ""direction"": ""raises""}, {""feature"": ""Family income vs poverty line"", ""direction"": ""lowers""}, {""feature"": ""Sex"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 45.9%
+Average reference risk (training background): 7.6%
+Rank: 22 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $52,312
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $170,989: +10.6 pp
+RAISES  Prior-year emergency visits = 3: +7.7 pp
+RAISES  Prior-year hospital discharges = 4: +6.5 pp
+RAISES  Emphysema = Yes: +5.5 pp
+LOWERS  Family income vs poverty line = High income: -1.5 pp
+LOWERS  Sex = Male: -1.2 pp",False,17.37,True,True,0,0,0,True,False,False,True,False,name these factors in plain words in the summary itself: Prior-year total expenditure,Prior-year total expenditure
+P06942,23,45.7,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 45.7%, which is significantly higher than the average risk of 7.6% for people in a similar group. The model indicates several factors increased this risk, while others decreased it. The predicted healthcare spending for this person next year is also quite high at $33,416.","A care manager could initially review the person's recent hospital and emergency room use, as indicated by the prior-year emergency visits and hospital discharges.",45.7,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Coronary heart disease"", ""direction"": ""raises""}, {""feature"": ""Prior-year office-based visits"", ""direction"": ""lowers""}, {""feature"": ""Cancer"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 45.7%
+Average reference risk (training background): 7.6%
+Rank: 23 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $33,416
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $88,211: +9.4 pp
+RAISES  Prior-year emergency visits = 3: +8.4 pp
+RAISES  Prior-year hospital discharges = 2: +5.9 pp
+RAISES  Coronary heart disease = Yes: +3.3 pp
+LOWERS  Prior-year office-based visits = 4: -1.5 pp
+LOWERS  Cancer = No: -0.5 pp",False,17.11,True,True,0,0,0,True,False,False,True,False,name these factors in plain words in the summary itself: Prior-year total expenditure,Prior-year total expenditure
+P11566,24,45.4,ollama,gemma3:12b,"This person has a predicted 45.4% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. Their predicted healthcare spending next year is also quite high, at $22,445. Several factors increased their predicted risk, while a few decreased it. They rank 24th out of 2694 people in this review, indicating a relatively high risk level.",A care manager could initially review the person's prior emergency room visits and hospital discharges to understand recent healthcare utilization.,45.4,"[{""feature"": ""Prior-year emergency visits = 2"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure = $9,970"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges = 1"", ""direction"": ""raises""}, {""feature"": ""High blood pressure = Yes"", ""direction"": ""raises""}, {""feature"": ""Sex = Male"", ""direction"": ""lowers""}, {""feature"": ""Other heart disease = No"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 45.4%
+Average reference risk (training background): 7.6%
+Rank: 24 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $22,445
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 2: +9.1 pp
+RAISES  Prior-year total expenditure = $9,970: +6.3 pp
+RAISES  Prior-year hospital discharges = 1: +3.9 pp
+RAISES  High blood pressure = Yes: +3.4 pp
+LOWERS  Sex = Male: -1.1 pp
+LOWERS  Other heart disease = No: -0.3 pp",True,35.78,True,True,0,0,6,True,False,False,True,False,name these factors in plain words in the summary itself: Prior-year total expenditure,Prior-year total expenditure
+P07947,25,44.5,ollama,gemma3:12b,"This person has a predicted 44.5% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. Their predicted healthcare spending is also very high at $60,880. Several factors increased their risk, including older age, high prior-year healthcare spending, emergency room visits, and hospital discharges. Factors that lowered the risk included their perception of physical health and dental visits. This places them among the highest risk individuals in the group, ranking 25 out of 2694.",A care manager could initially review the person's prior emergency room visits and hospital discharges to understand recent healthcare utilization patterns.,44.5,"[{""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health"", ""direction"": ""lowers""}, {""feature"": ""Prior-year dental visits"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 44.5%
+Average reference risk (training background): 7.6%
+Rank: 25 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $60,880
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Age at year-1 end = 85: +7.7 pp
+RAISES  Prior-year total expenditure = $53,094: +6.9 pp
+RAISES  Prior-year emergency visits = 1: +5.6 pp
+RAISES  Prior-year hospital discharges = 2: +3.6 pp
+LOWERS  Perceived physical health = Very good: -1.9 pp
+LOWERS  Prior-year dental visits = 1: -1.6 pp",False,19.65,True,True,0,0,0,True,True,False,True,True,,
+P05838,26,44.5,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 44.5%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also quite high at $26,667. Several factors increased their predicted risk, while others decreased it. This person ranks 26th out of 2694 people in this review, indicating a relatively high risk level.",A care manager could initially review the person's prior emergency room visits to understand the circumstances surrounding those events.,44.5,"[{""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Emphysema"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year dental visits"", ""direction"": ""lowers""}, {""feature"": ""Prior-year office-based visits"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 44.5%
+Average reference risk (training background): 7.6%
+Rank: 26 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $26,667
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 1: +6.6 pp
+RAISES  Emphysema = Yes: +5.0 pp
+RAISES  Age at year-1 end = 78: +4.8 pp
+RAISES  Prior-year total expenditure = $10,890: +3.8 pp
+LOWERS  Prior-year dental visits = 1: -1.5 pp
+LOWERS  Prior-year office-based visits = 5: -1.2 pp",False,18.07,True,True,0,0,0,True,False,False,True,False,"name these factors in plain words in the summary itself: Emphysema, Age at year-1 end",Emphysema; Age at year-1 end
+P04450,27,44.4,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 44.4%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also very high, at $48,815. Several factors increased their predicted risk, including their age, prior healthcare spending, and the presence of emphysema and coronary heart disease. A few factors lowered the risk, such as having no emergency visits and living in the Western US.",A care manager could initially review the person's history of emphysema and coronary heart disease to understand how these conditions are being managed.,44.4,"[{""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Emphysema"", ""direction"": ""raises""}, {""feature"": ""Coronary heart disease"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""lowers""}, {""feature"": ""Census region"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 44.4%
+Average reference risk (training background): 7.6%
+Rank: 27 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $48,815
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Age at year-1 end = 74: +6.3 pp
+RAISES  Prior-year total expenditure = $58,554: +6.1 pp
+RAISES  Emphysema = Yes: +4.6 pp
+RAISES  Coronary heart disease = Yes: +3.4 pp
+LOWERS  Prior-year emergency visits = 0: -1.4 pp
+LOWERS  Census region = West: -0.8 pp",False,18.83,True,True,0,0,0,True,True,False,True,True,,
+P11886,28,44.2,ollama,gemma3:12b,"This person’s predicted risk of a hospital stay next year is 44.2%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also quite high, at $29,529. Several factors increased their predicted risk, while others lowered it. ","A care manager could initially review the person's recent emergency room visits, prior-year total expenditure, and age to understand the context of these factors.",44.2,"[{""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Sex"", ""direction"": ""lowers""}, {""feature"": ""Arthritis"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 44.2%
+Average reference risk (training background): 7.6%
+Rank: 28 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $29,529
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 1: +6.9 pp
+RAISES  Prior-year total expenditure = $27,394: +4.8 pp
+RAISES  Age at year-1 end = 76: +3.8 pp
+RAISES  Prior-year hospital discharges = 1: +3.4 pp
+LOWERS  Sex = Male: -1.0 pp
+LOWERS  Arthritis = No: -0.4 pp",True,36.23,True,True,0,0,0,True,True,False,True,True,,
+P01419,29,43.9,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 43.9%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also very high, at $43,063. Several factors increased their predicted risk, while a few decreased it. This person ranks 29th out of 2694 people in this review, indicating a relatively high risk level.",A care manager could initially review the person's prior-year emergency visits and total healthcare expenditure to understand recent utilization patterns.,43.9,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Coronary heart disease"", ""direction"": ""raises""}, {""feature"": ""Prior-year dental visits"", ""direction"": ""lowers""}, {""feature"": ""Sex"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 43.9%
+Average reference risk (training background): 7.6%
+Rank: 29 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $43,063
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $62,859: +6.7 pp
+RAISES  Prior-year emergency visits = 1: +6.0 pp
+RAISES  Age at year-1 end = 79: +5.3 pp
+RAISES  Coronary heart disease = Yes: +3.2 pp
+LOWERS  Prior-year dental visits = 1: -1.7 pp
+LOWERS  Sex = Male: -0.8 pp",False,18.42,True,True,0,0,0,True,False,False,True,False,name these factors in plain words in the summary itself: Age at year-1 end,Age at year-1 end
+P03503,30,43.9,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 43.9%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also quite high, at $48,505. Several factors increased their predicted risk, while a few lowered it. This person ranks 30th out of 2694 people in this review, indicating a relatively high risk level.",A care manager could initially review the person's prior emergency room visits and prescription history to understand recent healthcare utilization.,43.9,"[{""feature"": ""Prior-year emergency visits = 2"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure = $37,463"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health = Fair"", ""direction"": ""raises""}, {""feature"": ""Prior-year prescriptions incl. refills = 95"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end = 49"", ""direction"": ""lowers""}, {""feature"": ""Prior-year hospital discharges = 0"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 43.9%
+Average reference risk (training background): 7.6%
+Rank: 30 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $48,505
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 2: +8.6 pp
+RAISES  Prior-year total expenditure = $37,463: +5.6 pp
+RAISES  Perceived physical health = Fair: +3.7 pp
+RAISES  Prior-year prescriptions incl. refills = 95: +3.2 pp
+LOWERS  Age at year-1 end = 49: -3.0 pp
+LOWERS  Prior-year hospital discharges = 0: -0.2 pp",True,40.51,True,True,0,0,6,True,False,False,True,False,"name these factors in plain words in the summary itself: Prior-year total expenditure, Perceived physical health",Prior-year total expenditure; Perceived physical health
+P13172,31,43.6,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 43.6%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also quite high, at $25,933. The model indicates several factors increased their risk, while a few lowered it, resulting in a relatively high rank of 31 out of 2694 people in the review pool.",A care manager could initially review the person's prior emergency room visits and hospital discharge history to understand recent healthcare utilization.,43.6,"[{""feature"": ""Prior-year emergency visits = 2"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure = $16,302"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health = Fair"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges = 1"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end = 63"", ""direction"": ""lowers""}, {""feature"": ""Cancer = No"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 43.6%
+Average reference risk (training background): 7.6%
+Rank: 31 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $25,933
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 2: +9.6 pp
+RAISES  Prior-year total expenditure = $16,302: +5.8 pp
+RAISES  Perceived physical health = Fair: +4.6 pp
+RAISES  Prior-year hospital discharges = 1: +3.5 pp
+LOWERS  Age at year-1 end = 63: -1.2 pp
+LOWERS  Cancer = No: -0.5 pp",True,39.17,True,True,0,0,6,True,False,False,True,False,"name these factors in plain words in the summary itself: Prior-year total expenditure, Perceived physical health",Prior-year total expenditure; Perceived physical health
+P07351,32,42.8,ollama,gemma3:12b,"This person has a predicted 42.8% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. The model also predicts substantial healthcare spending of $25,994. Several factors increased this person’s predicted risk, including recent emergency room visits, their age, prior hospital discharges, and overall healthcare spending. A slightly lower risk was associated with being male and reporting very good physical health.",A care manager could initially review the person's recent emergency room visits to understand the circumstances surrounding those events.,42.8,"[{""feature"": ""Prior-year emergency visits = 2"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end = 76"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges = 2"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure = $16,871"", ""direction"": ""raises""}, {""feature"": ""Sex = Male"", ""direction"": ""lowers""}, {""feature"": ""Perceived physical health = Very good"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 42.8%
+Average reference risk (training background): 7.6%
+Rank: 32 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $25,994
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 2: +7.4 pp
+RAISES  Age at year-1 end = 76: +4.9 pp
+RAISES  Prior-year hospital discharges = 2: +4.6 pp
+RAISES  Prior-year total expenditure = $16,871: +4.4 pp
+LOWERS  Sex = Male: -0.9 pp
+LOWERS  Perceived physical health = Very good: -0.6 pp",True,35.94,True,True,0,0,6,True,True,False,True,True,,
+P11263,33,42.3,ollama,gemma3:12b,"This person has a predicted 42.3% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. The model estimates their healthcare spending next year will be $48,128. Several factors increased their predicted risk, including high prior-year healthcare spending, frequent emergency visits and hospital discharges, and age. Their sex and perceived mental health slightly lowered the predicted risk.",A care manager could initially review the person's prior hospital and emergency room use to understand the patterns of care.,42.3,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Sex"", ""direction"": ""lowers""}, {""feature"": ""Perceived mental health"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 42.3%
+Average reference risk (training background): 7.6%
+Rank: 33 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $48,128
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $71,158: +10.3 pp
+RAISES  Prior-year emergency visits = 7: +7.7 pp
+RAISES  Prior-year hospital discharges = 3: +4.7 pp
+RAISES  Age at year-1 end = 70: +3.7 pp
+LOWERS  Sex = Male: -1.1 pp
+LOWERS  Perceived mental health = Excellent: -1.0 pp",False,17.28,True,True,0,0,0,True,True,False,True,True,,
+P09594,34,42.2,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 42.2%, which is significantly higher than the average risk of 7.6% for people in similar situations. The model indicates several factors increased this risk, including high prior-year spending, a diagnosis of emphysema, prior emergency room visits, and age. Factors that lowered the predicted risk include a report of no high blood pressure and excellent perceived mental health. This person’s risk places them in the 34th percentile of the 2694 people being reviewed.",A care manager could initially review the person's prior-year healthcare spending and emergency room visits to understand the patterns of care.,42.2,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Emphysema"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""High blood pressure"", ""direction"": ""lowers""}, {""feature"": ""Perceived mental health"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 42.2%
+Average reference risk (training background): 7.6%
+Rank: 34 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $87,722
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $201,861: +7.3 pp
+RAISES  Emphysema = Yes: +4.5 pp
+RAISES  Prior-year emergency visits = 1: +3.9 pp
+RAISES  Age at year-1 end = 74: +3.2 pp
+LOWERS  High blood pressure = No: -1.8 pp
+LOWERS  Perceived mental health = Excellent: -1.0 pp",False,19.21,True,True,0,0,0,True,True,False,True,True,,
+P09233,35,41.8,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 41.8%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also very high, at $49,385. Several factors increased their predicted risk, while a few decreased it. This person ranks 35th out of 2694 people in this review, indicating a relatively high risk level.","A care manager could initially review the person's prior-year healthcare usage, specifically emergency visits and hospital discharges, to understand the patterns contributing to the elevated risk.",41.8,"[{""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Prior-year dental visits"", ""direction"": ""lowers""}, {""feature"": ""Cancer"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 41.8%
+Average reference risk (training background): 7.6%
+Rank: 35 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $49,385
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year total expenditure = $69,864: +7.9 pp
+RAISES  Age at year-1 end = 85: +7.8 pp
+RAISES  Prior-year emergency visits = 1: +6.4 pp
+RAISES  Prior-year hospital discharges = 2: +3.5 pp
+LOWERS  Prior-year dental visits = 3: -2.0 pp
+LOWERS  Cancer = No: -0.5 pp",False,18.92,True,True,0,0,0,True,False,False,True,False,"name these factors in plain words in the summary itself: Prior-year total expenditure, Age at year-1 end",Prior-year total expenditure; Age at year-1 end
+P05212,36,41.6,ollama,gemma3:12b,"This person’s predicted risk of a hospital stay next year is 41.6%, which is significantly higher than the average risk of 7.6% for people in similar situations. Their risk rank is 36 out of 2694 people being reviewed, indicating a relatively high level of predicted risk. A separate model predicts substantial healthcare spending of $17,512 next year. Several factors increased this predicted risk, while others decreased it.","A care manager could initially review the person's prior-year emergency room visits, age, and hospital discharge history to understand recent utilization patterns.",41.6,"[{""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges"", ""direction"": ""raises""}, {""feature"": ""Prior-year office-based visits"", ""direction"": ""lowers""}, {""feature"": ""Cancer"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 41.6%
+Average reference risk (training background): 7.6%
+Rank: 36 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $17,512
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 4: +8.1 pp
+RAISES  Age at year-1 end = 85: +6.9 pp
+RAISES  Prior-year hospital discharges = 2: +4.2 pp
+RAISES  Prior-year total expenditure = $17,386: +4.1 pp
+LOWERS  Prior-year office-based visits = 6: -1.0 pp
+LOWERS  Cancer = No: -0.7 pp",True,36.52,True,True,0,0,0,True,True,False,True,True,,
+P12663,37,41.5,ollama,gemma3:12b,"This person’s predicted risk of a hospital stay next year is 41.5%, which is significantly higher than the average risk of 7.6% for people in a similar group. Their predicted healthcare spending next year is also quite high, at $36,658. Several factors increased their predicted risk, while others decreased it. This person ranks 37th out of 2694 people in this review, indicating a relatively high level of predicted risk.",A care manager could initially review the person's prior emergency room visits to understand recent healthcare utilization.,41.5,"[{""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health"", ""direction"": ""raises""}]","Predicted probability of a hospital stay next year: 41.5%
+Average reference risk (training background): 7.6%
+Rank: 37 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $36,658
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 1: +6.9 pp
+RAISES  Prior-year total expenditure = $42,227: +5.8 pp
+RAISES  Perceived physical health = Fair: +3.7 pp
+RAISES  Insurance coverage = 65+ edited medicare and oth pub only: +3.5 pp
+LOWERS  Prior-year office-based visits = 4: -1.3 pp
+LOWERS  Sex = Male: -0.9 pp",True,33.88,True,True,0,0,0,True,False,False,True,False,"name these factors in plain words in the summary itself: Prior-year total expenditure, Perceived physical health",Prior-year total expenditure; Perceived physical health
+P01969,38,40.9,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 40.9%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also quite high, at $20,921. Several factors increased their predicted risk, while a few lowered it. This suggests a need for careful review of their current situation.",A care manager should first review the person's prior emergency room visits to understand the circumstances surrounding those events.,40.9,"[{""feature"": ""Prior-year emergency visits = 2"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure = $10,861"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health = Fair"", ""direction"": ""raises""}, {""feature"": ""High blood pressure = Yes"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end = 52"", ""direction"": ""lowers""}, {""feature"": ""Sex = Male"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 40.9%
+Average reference risk (training background): 7.6%
+Rank: 38 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $20,921
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 2: +9.0 pp
+RAISES  Prior-year total expenditure = $10,861: +5.5 pp
+RAISES  Perceived physical health = Fair: +5.1 pp
+RAISES  High blood pressure = Yes: +3.6 pp
+LOWERS  Age at year-1 end = 52: -2.3 pp
+LOWERS  Sex = Male: -1.6 pp",True,37.09,True,True,0,0,6,True,False,False,True,False,"name these factors in plain words in the summary itself: Prior-year total expenditure, Perceived physical health",Prior-year total expenditure; Perceived physical health
+P02917,39,40.8,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 40.8%, which is significantly higher than the average risk of 7.6% for people in a similar group. The model estimates their healthcare spending next year will be $34,916. Several factors increased their predicted risk, while a few lowered it. This person's risk rank is 39 out of 2694 people in the review pool, indicating a relatively high risk level.",A care manager could initially review the person's prior emergency room visits and hospital discharges to understand recent healthcare utilization.,40.8,"[{""feature"": ""Prior-year emergency visits = 1"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure = $32,600"", ""direction"": ""raises""}, {""feature"": ""Prior-year hospital discharges = 3"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health = Fair"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end = 53"", ""direction"": ""lowers""}, {""feature"": ""Sex = Male"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 40.8%
+Average reference risk (training background): 7.6%
+Rank: 39 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $34,916
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 1: +8.2 pp
+RAISES  Prior-year total expenditure = $32,600: +6.1 pp
+RAISES  Prior-year hospital discharges = 3: +5.4 pp
+RAISES  Perceived physical health = Fair: +4.2 pp
+LOWERS  Age at year-1 end = 53: -2.0 pp
+LOWERS  Sex = Male: -1.5 pp",True,35.37,True,True,0,0,6,True,True,False,True,True,,
+P06553,40,40.8,ollama,gemma3:12b,"This person’s predicted risk of a hospital stay next year is 40.8%, which is significantly higher than the average risk of 7.6% for people in similar situations. Their predicted healthcare spending next year is also quite high, at $17,174. Several factors increased their predicted risk, while a few decreased it. This person ranks 40 out of 2694 people in the review pool, indicating a relatively high risk level.",A care manager could initially review the person's prior emergency room visits to understand the circumstances surrounding those visits.,40.8,"[{""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health"", ""direction"": ""raises""}]","Predicted probability of a hospital stay next year: 40.8%
+Average reference risk (training background): 7.6%
+Rank: 40 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $17,174
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 1: +8.9 pp
+RAISES  Prior-year total expenditure = $8,551: +5.1 pp
+RAISES  Perceived physical health = Fair: +4.5 pp
+RAISES  Prior-year prescriptions incl. refills = 113: +4.0 pp
+LOWERS  Age at year-1 end = 58: -2.4 pp
+LOWERS  Cancer = No: -0.5 pp",True,33.75,True,True,0,0,0,True,False,False,True,False,"name these factors in plain words in the summary itself: Prior-year total expenditure, Perceived physical health",Prior-year total expenditure; Perceived physical health
+P04937,41,40.8,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 40.8%, which is significantly higher than the average risk of 7.6% for people in similar situations. The model indicates several factors increased this risk, while a few lowered it. The person's rank in the review pool is 41 out of 2694, suggesting a relatively high risk compared to others being assessed. A separate cost model predicts substantial healthcare spending of $26,746 next year.",A care manager could initially review the person's prior emergency room visits to understand recent healthcare utilization patterns.,40.8,"[{""feature"": ""Prior-year emergency visits = 2"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure = $26,290"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health = Fair"", ""direction"": ""raises""}, {""feature"": ""High blood pressure = Yes"", ""direction"": ""raises""}, {""feature"": ""Sex = Male"", ""direction"": ""lowers""}, {""feature"": ""Cancer = No"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 40.8%
+Average reference risk (training background): 7.6%
+Rank: 41 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $26,746
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 2: +9.1 pp
+RAISES  Prior-year total expenditure = $26,290: +5.6 pp
+RAISES  Perceived physical health = Fair: +4.1 pp
+RAISES  High blood pressure = Yes: +3.6 pp
+LOWERS  Sex = Male: -1.2 pp
+LOWERS  Cancer = No: -0.5 pp",True,38.63,True,True,0,0,6,True,False,False,True,False,name these factors in plain words in the summary itself: Perceived physical health,Perceived physical health
+P04047,42,40.7,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 40.7%, which is significantly higher than the average risk of 7.6% for people in similar situations. The model indicates several factors increased this risk, while others decreased it. The person's predicted healthcare spending next year is also quite high at $22,452.",A care manager could initially review the person's emergency room visits and overall healthcare spending to understand recent utilization patterns.,40.7,"[{""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health"", ""direction"": ""raises""}, {""feature"": ""Prior-year office-based visits"", ""direction"": ""lowers""}, {""feature"": ""Cancer"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 40.7%
+Average reference risk (training background): 7.6%
+Rank: 42 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $22,452
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Age at year-1 end = 84: +7.9 pp
+RAISES  Prior-year emergency visits = 6: +7.4 pp
+RAISES  Prior-year total expenditure = $27,291: +4.5 pp
+RAISES  Perceived physical health = Fair: +3.1 pp
+LOWERS  Prior-year office-based visits = 2: -0.9 pp
+LOWERS  Cancer = No: -0.5 pp",False,16.6,True,True,0,0,0,True,False,False,True,False,name these factors in plain words in the summary itself: Age at year-1 end,Age at year-1 end
+P03115,43,40.6,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 40.6%, which is significantly higher than the average risk of 7.6% for people in similar situations. The model indicates this person's predicted healthcare spending next year is $38,517. Several factors increased the predicted risk, while a few decreased it. This person ranks 43 out of 2694 people in the review pool, suggesting a relatively high level of predicted risk.",A care manager could initially review the person's prior emergency room visits and overall healthcare spending to understand recent utilization patterns.,40.6,"[{""feature"": ""Prior-year emergency visits = 3"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure = $35,078"", ""direction"": ""raises""}, {""feature"": ""Insurance coverage = 65+ edited medicare and oth pub only"", ""direction"": ""raises""}, {""feature"": ""High blood pressure = Yes"", ""direction"": ""raises""}, {""feature"": ""Cancer = No"", ""direction"": ""lowers""}, {""feature"": ""Prior-year hospital discharges = 0"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 40.6%
+Average reference risk (training background): 7.6%
+Rank: 43 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $38,517
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 3: +6.8 pp
+RAISES  Prior-year total expenditure = $35,078: +6.4 pp
+RAISES  Insurance coverage = 65+ edited medicare and oth pub only: +3.5 pp
+RAISES  High blood pressure = Yes: +3.3 pp
+LOWERS  Cancer = No: -0.4 pp
+LOWERS  Prior-year hospital discharges = 0: -0.3 pp",True,37.42,True,True,0,0,6,True,False,False,True,False,name these factors in plain words in the summary itself: Insurance coverage,Insurance coverage
+P03291,44,39.9,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 39.9%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also quite high at $7,927. Several factors increased their predicted risk, while others decreased it. This person ranks 44th out of 2694 people in this review, indicating a relatively high risk level.",A care manager could initially review the person's recent emergency room visits to understand the circumstances surrounding those events.,39.9,"[{""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Insurance coverage"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""lowers""}, {""feature"": ""Census region"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 39.9%
+Average reference risk (training background): 7.6%
+Rank: 44 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $7,927
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Age at year-1 end = 85: +10.7 pp
+RAISES  Perceived physical health = Fair: +5.1 pp
+RAISES  Prior-year emergency visits = 1: +5.1 pp
+RAISES  Insurance coverage = 65+ edited medicare and oth pub only: +3.5 pp
+LOWERS  Prior-year total expenditure = $364: -3.0 pp
+LOWERS  Census region = West: -1.1 pp",False,17.88,True,True,0,0,0,True,False,False,True,False,"name these factors in plain words in the summary itself: Age at year-1 end, Perceived physical health",Age at year-1 end; Perceived physical health
+P05009,45,39.7,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 39.7%, which is significantly higher than the average risk of 7.6% for people in similar situations. The model indicates several factors increased this risk, while others decreased it. The predicted healthcare spending for this person next year is also quite high at $35,316.",A care manager could initially review the person's prior emergency room visits to understand the circumstances surrounding those events.,39.7,"[{""feature"": ""Prior-year emergency visits = 1"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure = $27,571"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health = Fair"", ""direction"": ""raises""}, {""feature"": ""Insurance coverage = 65+ edited medicare and oth pub only"", ""direction"": ""raises""}, {""feature"": ""Prior-year office-based visits = 4"", ""direction"": ""lowers""}, {""feature"": ""Other heart disease = No"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 39.7%
+Average reference risk (training background): 7.6%
+Rank: 45 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $35,316
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 1: +6.7 pp
+RAISES  Prior-year total expenditure = $27,571: +4.6 pp
+RAISES  Perceived physical health = Fair: +3.6 pp
+RAISES  Insurance coverage = 65+ edited medicare and oth pub only: +3.3 pp
+LOWERS  Prior-year office-based visits = 4: -1.3 pp
+LOWERS  Other heart disease = No: -0.3 pp",True,34.53,True,True,0,0,6,True,False,False,True,False,"name these factors in plain words in the summary itself: Prior-year total expenditure, Perceived physical health",Prior-year total expenditure; Perceived physical health
+P03203,46,39.2,ollama,gemma3:12b,"This person has a predicted 39.2% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6% for people in similar situations. The model also predicts substantial healthcare spending of $25,193. Several factors increased this person’s predicted risk, while others slightly decreased it. This person’s risk is relatively high compared to others in the review pool, ranking 46 out of 2694.",A care manager could initially review the person's prior emergency room visits to understand recent healthcare utilization.,39.2,"[{""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Cancer"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Sex"", ""direction"": ""lowers""}, {""feature"": ""Census region"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 39.2%
+Average reference risk (training background): 7.6%
+Rank: 46 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $25,193
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 1: +5.6 pp
+RAISES  Age at year-1 end = 75: +4.7 pp
+RAISES  Cancer = Yes: +4.1 pp
+RAISES  Prior-year total expenditure = $13,943: +4.1 pp
+LOWERS  Sex = Male: -1.0 pp
+LOWERS  Census region = West: -0.6 pp",True,35.77,True,True,0,0,0,True,False,False,True,False,"name these factors in plain words in the summary itself: Age at year-1 end, Cancer",Age at year-1 end; Cancer
+P09930,47,39.2,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 39.2%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. The model indicates several factors increased this risk, while others decreased it. This person ranks 47th out of 2694 people in the review pool, suggesting a relatively high level of predicted risk.",A care manager could initially review the person's prior emergency room visits to understand recent healthcare utilization.,39.2,"[{""feature"": ""Prior-year emergency visits = 1"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure = $37,368"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end = 71"", ""direction"": ""raises""}, {""feature"": ""Perceived physical health = Fair"", ""direction"": ""raises""}, {""feature"": ""Prior-year dental visits = 2"", ""direction"": ""lowers""}, {""feature"": ""Census region = West"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 39.2%
+Average reference risk (training background): 7.6%
+Rank: 47 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $33,774
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 1: +6.2 pp
+RAISES  Prior-year total expenditure = $37,368: +5.3 pp
+RAISES  Age at year-1 end = 71: +4.2 pp
+RAISES  Perceived physical health = Fair: +4.1 pp
+LOWERS  Prior-year dental visits = 2: -1.6 pp
+LOWERS  Census region = West: -1.1 pp",True,32.36,True,True,0,0,6,True,False,False,True,False,"name these factors in plain words in the summary itself: Prior-year total expenditure, Age at year-1 end",Prior-year total expenditure; Age at year-1 end
+P07016,48,39.0,ollama,gemma3:12b,"This person's predicted risk of a hospital stay next year is 39.0%, which is significantly higher than the average risk of 7.6% seen in the group used to build the model. Their predicted healthcare spending next year is also quite high, at $39,724. Several factors increased their predicted risk, while a few decreased it. This person's risk places them in the 48th highest risk percentile out of 2694 people.",A care manager could initially review the person's prior-year emergency room visits to understand recent healthcare utilization.,39.0,"[{""feature"": ""Prior-year emergency visits = 2"", ""direction"": ""raises""}, {""feature"": ""Age at year-1 end = 82"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure = $38,973"", ""direction"": ""raises""}, {""feature"": ""Insurance coverage = 65+ edited medicare and oth pub only"", ""direction"": ""raises""}, {""feature"": ""Sex = Male"", ""direction"": ""lowers""}, {""feature"": ""Census region = West"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 39.0%
+Average reference risk (training background): 7.6%
+Rank: 48 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $39,724
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Prior-year emergency visits = 2: +7.9 pp
+RAISES  Age at year-1 end = 82: +5.9 pp
+RAISES  Prior-year total expenditure = $38,973: +5.3 pp
+RAISES  Insurance coverage = 65+ edited medicare and oth pub only: +4.0 pp
+LOWERS  Sex = Male: -1.0 pp
+LOWERS  Census region = West: -1.0 pp",True,34.97,True,True,0,0,6,True,False,False,True,False,"name these factors in plain words in the summary itself: Age at year-1 end, Prior-year total expenditure",Age at year-1 end; Prior-year total expenditure
+P06868,49,38.6,ollama,gemma3:12b,"This person has a predicted 38.6% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. Their predicted healthcare spending is also quite high at $24,332. The model indicates that their age, presence of coronary heart disease, prior healthcare spending, and number of office visits increased their predicted risk, while the absence of emergency visits and cancer decreased it.",A care manager could initially review the person's history of coronary heart disease and recent healthcare spending to understand the factors contributing to the elevated risk.,38.6,"[{""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Coronary heart disease"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year office-based visits"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""lowers""}, {""feature"": ""Cancer"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 38.6%
+Average reference risk (training background): 7.6%
+Rank: 49 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $24,332
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Age at year-1 end = 85: +10.9 pp
+RAISES  Coronary heart disease = Yes: +3.6 pp
+RAISES  Prior-year total expenditure = $7,042: +2.9 pp
+RAISES  Prior-year office-based visits = 1: +2.6 pp
+LOWERS  Prior-year emergency visits = 0: -1.4 pp
+LOWERS  Cancer = No: -0.7 pp",False,17.6,True,True,0,0,0,True,True,False,True,True,,
+P05609,50,38.6,ollama,gemma3:12b,"This person has a predicted 38.6% chance of a hospital stay next year, which is significantly higher than the average risk of 7.6%. Their predicted healthcare spending next year is also very high, at $78,051. Several factors increased their predicted risk, including older age, high prior-year healthcare spending, frequent emergency visits, and high blood pressure. A higher income and living in the Western US slightly lowered the predicted risk.",A care manager could initially review the person's prior-year emergency visits to understand the circumstances surrounding those events.,38.6,"[{""feature"": ""Age at year-1 end"", ""direction"": ""raises""}, {""feature"": ""Prior-year total expenditure"", ""direction"": ""raises""}, {""feature"": ""Prior-year emergency visits"", ""direction"": ""raises""}, {""feature"": ""High blood pressure"", ""direction"": ""raises""}, {""feature"": ""Family income vs poverty line"", ""direction"": ""lowers""}, {""feature"": ""Census region"", ""direction"": ""lowers""}]","Predicted probability of a hospital stay next year: 38.6%
+Average reference risk (training background): 7.6%
+Rank: 50 of 2694 people in the review pool (1 = highest risk)
+Separate cost model, predicted next-year healthcare spending: $78,051
+
+Factors (name = this person's value: contribution in percentage points):
+RAISES  Age at year-1 end = 85: +9.8 pp
+RAISES  Prior-year total expenditure = $146,441: +6.9 pp
+RAISES  Prior-year emergency visits = 2: +6.4 pp
+RAISES  High blood pressure = Yes: +2.9 pp
+LOWERS  Family income vs poverty line = High income: -1.5 pp
+LOWERS  Census region = West: -1.0 pp",False,17.59,True,True,0,0,0,True,True,False,True,True,,

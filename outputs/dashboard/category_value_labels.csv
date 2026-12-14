@@ -1,0 +1,243 @@
+original_code,official_label,model_value,feature,panel,display_label
+2,2 FEMALE,2,SEX,27,Female
+1,1 MALE,1,SEX,27,Male
+2,2 MIDWEST,2,REGIONY1,27,Midwest
+1,1 NORTHEAST,1,REGIONY1,27,Northeast
+4,4 WEST,4,REGIONY1,27,West
+3,3 SOUTH,3,REGIONY1,27,South
+-1,-1 INAPPLICABLE,inapplicable,REGIONY1,27,Inapplicable
+5,5 HIGH INCOME,5,POVCATY1,27,High income
+3,3 LOW INCOME,3,POVCATY1,27,Low income
+1,1 POOR/NEGATIVE,1,POVCATY1,27,Poor/negative
+4,4 MIDDLE INCOME,4,POVCATY1,27,Middle income
+2,2 NEAR POOR,2,POVCATY1,27,Near poor
+-1,-1 INAPPLICABLE,inapplicable,POVCATY1,27,Inapplicable
+1,1 <65 ANY PRIVATE,1,INSURCY1,27,<65 any private
+4,4 65+ EDITED MEDICARE ONLY,4,INSURCY1,27,65+ edited medicare only
+2,2 <65 PUBLIC ONLY,2,INSURCY1,27,<65 public only
+3,3 <65 UNINSURED,3,INSURCY1,27,<65 uninsured
+5,5 65+ EDITED MEDICARE AND PRIVATE,5,INSURCY1,27,65+ edited medicare and private
+6,6 65+ EDITED MEDICARE AND OTH PUB ONLY,6,INSURCY1,27,65+ edited medicare and oth pub only
+-1,-1 INAPPLICABLE,inapplicable,INSURCY1,27,Inapplicable
+7,7 65+ UNINSURED,7,INSURCY1,27,65+ uninsured
+8,8 65+ NO MEDICARE AND ANY PUBLIC/PRIVATE,8,INSURCY1,27,65+ no medicare and any public/private
+3,3 DIVORCED,3,MARRYY1X,27,Divorced
+5,5 NEVER MARRIED,5,MARRYY1X,27,Never married
+2,2 WIDOWED,2,MARRYY1X,27,Widowed
+1,1 MARRIED,1,MARRYY1X,27,Married
+6,6 UNDER AGE 16 - INAPPLICABLE,6,MARRYY1X,27,Under age 16 - inapplicable
+4,4 SEPARATED,4,MARRYY1X,27,Separated
+-1,-1 INAPPLICABLE,inapplicable,MARRYY1X,27,Inapplicable
+-7,-7 REFUSED,refused,MARRYY1X,27,Refused
+3,3 GOOD,3,RTHLTH2,27,Good
+2,2 VERY GOOD,2,RTHLTH2,27,Very good
+1,1 EXCELLENT,1,RTHLTH2,27,Excellent
+4,4 FAIR,4,RTHLTH2,27,Fair
+5,5 POOR,5,RTHLTH2,27,Poor
+-1,-1 INAPPLICABLE,inapplicable,RTHLTH2,27,Inapplicable
+-7,-7 REFUSED,refused,RTHLTH2,27,Refused
+-8,-8 DK,dont_know,RTHLTH2,27,Don't know
+2,2 VERY GOOD,2,MNHLTH2,27,Very good
+1,1 EXCELLENT,1,MNHLTH2,27,Excellent
+3,3 GOOD,3,MNHLTH2,27,Good
+4,4 FAIR,4,MNHLTH2,27,Fair
+5,5 POOR,5,MNHLTH2,27,Poor
+-1,-1 INAPPLICABLE,inapplicable,MNHLTH2,27,Inapplicable
+-7,-7 REFUSED,refused,MNHLTH2,27,Refused
+-8,-8 DK,dont_know,MNHLTH2,27,Don't know
+2,2 NO,2,ADLHLP1,27,No
+1,1 YES,1,ADLHLP1,27,Yes
+-1,-1 INAPPLICABLE,inapplicable,ADLHLP1,27,Inapplicable
+-7,-7 REFUSED,refused,ADLHLP1,27,Refused
+-8,-8 DK,dont_know,ADLHLP1,27,Don't know
+2,2 NO,2,IADLHP1,27,No
+1,1 YES,1,IADLHP1,27,Yes
+-1,-1 INAPPLICABLE,inapplicable,IADLHP1,27,Inapplicable
+-7,-7 REFUSED,refused,IADLHP1,27,Refused
+-8,-8 DK,dont_know,IADLHP1,27,Don't know
+2,2 NO,no,HIBPDXY1,27,No
+1,1 YES,yes,HIBPDXY1,27,Yes
+-1,-1 INAPPLICABLE,inapplicable,HIBPDXY1,27,Inapplicable
+-8,-8 DK,dont_know,HIBPDXY1,27,Don't know
+-7,-7 REFUSED,refused,HIBPDXY1,27,Refused
+2,2 NO,no,CHDDXY1,27,No
+-1,-1 INAPPLICABLE,inapplicable,CHDDXY1,27,Inapplicable
+1,1 YES,yes,CHDDXY1,27,Yes
+-8,-8 DK,dont_know,CHDDXY1,27,Don't know
+-7,-7 REFUSED,refused,CHDDXY1,27,Refused
+2,2 NO,no,ANGIDXY1,27,No
+-1,-1 INAPPLICABLE,inapplicable,ANGIDXY1,27,Inapplicable
+1,1 YES,yes,ANGIDXY1,27,Yes
+-8,-8 DK,dont_know,ANGIDXY1,27,Don't know
+-7,-7 REFUSED,refused,ANGIDXY1,27,Refused
+2,2 NO,no,MIDXY1,27,No
+-1,-1 INAPPLICABLE,inapplicable,MIDXY1,27,Inapplicable
+1,1 YES,yes,MIDXY1,27,Yes
+-8,-8 DK,dont_know,MIDXY1,27,Don't know
+-7,-7 REFUSED,refused,MIDXY1,27,Refused
+2,2 NO,no,OHRTDXY1,27,No
+-1,-1 INAPPLICABLE,inapplicable,OHRTDXY1,27,Inapplicable
+1,1 YES,yes,OHRTDXY1,27,Yes
+-8,-8 DK,dont_know,OHRTDXY1,27,Don't know
+-7,-7 REFUSED,refused,OHRTDXY1,27,Refused
+2,2 NO,no,STRKDXY1,27,No
+-1,-1 INAPPLICABLE,inapplicable,STRKDXY1,27,Inapplicable
+1,1 YES,yes,STRKDXY1,27,Yes
+-8,-8 DK,dont_know,STRKDXY1,27,Don't know
+-7,-7 REFUSED,refused,STRKDXY1,27,Refused
+2,2 NO,no,EMPHDXY1,27,No
+-1,-1 INAPPLICABLE,inapplicable,EMPHDXY1,27,Inapplicable
+1,1 YES,yes,EMPHDXY1,27,Yes
+-8,-8 DK,dont_know,EMPHDXY1,27,Don't know
+-7,-7 REFUSED,refused,EMPHDXY1,27,Refused
+2,2 NO,no,CHOLDXY1,27,No
+1,1 YES,yes,CHOLDXY1,27,Yes
+-1,-1 INAPPLICABLE,inapplicable,CHOLDXY1,27,Inapplicable
+-8,-8 DK,dont_know,CHOLDXY1,27,Don't know
+-7,-7 REFUSED,refused,CHOLDXY1,27,Refused
+2,2 NO,no,CANCERY1,27,No
+1,1 YES,yes,CANCERY1,27,Yes
+-1,-1 INAPPLICABLE,inapplicable,CANCERY1,27,Inapplicable
+-8,-8 DK,dont_know,CANCERY1,27,Don't know
+-7,-7 REFUSED,refused,CANCERY1,27,Refused
+-15,-15 CANNOT BE COMPUTED,not_computable,CANCERY1,27,Cannot be computed
+1,1 YES,yes,DIABDXY1_M18,27,Yes
+2,2 NO,no,DIABDXY1_M18,27,No
+-1,-1 INAPPLICABLE,inapplicable,DIABDXY1_M18,27,Inapplicable
+-8,-8 DK,dont_know,DIABDXY1_M18,27,Don't know
+-7,-7 REFUSED,refused,DIABDXY1_M18,27,Refused
+2,2 NO,no,ASTHDXY1,27,No
+1,1 YES,yes,ASTHDXY1,27,Yes
+-1,-1 INAPPLICABLE,inapplicable,ASTHDXY1,27,Inapplicable
+-8,-8 DK,dont_know,ASTHDXY1,27,Don't know
+-7,-7 REFUSED,refused,ASTHDXY1,27,Refused
+2,2 NO,no,ARTHDXY1,27,No
+1,1 YES,yes,ARTHDXY1,27,Yes
+-1,-1 INAPPLICABLE,inapplicable,ARTHDXY1,27,Inapplicable
+-8,-8 DK,dont_know,ARTHDXY1,27,Don't know
+-7,-7 REFUSED,refused,ARTHDXY1,27,Refused
+3,3 NON-HISPANIC BLACK ONLY,3,RACETHX,27,Non-hispanic black only
+2,2 NON-HISPANIC WHITE ONLY,2,RACETHX,27,Non-hispanic white only
+1,1 HISPANIC,1,RACETHX,27,Hispanic
+5,5 NON-HISPANIC OTHER RACE OR MULTIPLE RACE,5,RACETHX,27,Non-hispanic other race or multiple race
+4,4 NON-HISPANIC ASIAN ONLY,4,RACETHX,27,Non-hispanic asian only
+2,2 FEMALE,2,SEX,28,Female
+1,1 MALE,1,SEX,28,Male
+3,3 SOUTH,3,REGIONY1,28,South
+1,1 NORTHEAST,1,REGIONY1,28,Northeast
+4,4 WEST,4,REGIONY1,28,West
+2,2 MIDWEST,2,REGIONY1,28,Midwest
+-1,-1 INAPPLICABLE,inapplicable,REGIONY1,28,Inapplicable
+4,4 MIDDLE INCOME,4,POVCATY1,28,Middle income
+5,5 HIGH INCOME,5,POVCATY1,28,High income
+1,1 POOR/NEGATIVE,1,POVCATY1,28,Poor/negative
+3,3 LOW INCOME,3,POVCATY1,28,Low income
+2,2 NEAR POOR,2,POVCATY1,28,Near poor
+-1,-1 INAPPLICABLE,inapplicable,POVCATY1,28,Inapplicable
+4,4 65+ EDITED MEDICARE ONLY,4,INSURCY1,28,65+ edited medicare only
+1,1 <65 ANY PRIVATE,1,INSURCY1,28,<65 any private
+2,2 <65 PUBLIC ONLY,2,INSURCY1,28,<65 public only
+3,3 <65 UNINSURED,3,INSURCY1,28,<65 uninsured
+5,5 65+ EDITED MEDICARE AND PRIVATE,5,INSURCY1,28,65+ edited medicare and private
+6,6 65+ EDITED MEDICARE AND OTH PUB ONLY,6,INSURCY1,28,65+ edited medicare and oth pub only
+-1,-1 INAPPLICABLE,inapplicable,INSURCY1,28,Inapplicable
+8,8 65+ NO MEDICARE AND ANY PUBLIC/PRIVATE,8,INSURCY1,28,65+ no medicare and any public/private
+7,7 65+ UNINSURED,7,INSURCY1,28,65+ uninsured
+2,2 WIDOWED,2,MARRYY1X,28,Widowed
+1,1 MARRIED,1,MARRYY1X,28,Married
+6,6 UNDER AGE 16 - INAPPLICABLE,6,MARRYY1X,28,Under age 16 - inapplicable
+5,5 NEVER MARRIED,5,MARRYY1X,28,Never married
+3,3 DIVORCED,3,MARRYY1X,28,Divorced
+4,4 SEPARATED,4,MARRYY1X,28,Separated
+-1,-1 INAPPLICABLE,inapplicable,MARRYY1X,28,Inapplicable
+-7,-7 REFUSED,refused,MARRYY1X,28,Refused
+3,3 GOOD,3,RTHLTH2,28,Good
+2,2 VERY GOOD,2,RTHLTH2,28,Very good
+1,1 EXCELLENT,1,RTHLTH2,28,Excellent
+4,4 FAIR,4,RTHLTH2,28,Fair
+5,5 POOR,5,RTHLTH2,28,Poor
+-1,-1 INAPPLICABLE,inapplicable,RTHLTH2,28,Inapplicable
+-7,-7 REFUSED,refused,RTHLTH2,28,Refused
+-8,-8 DK,dont_know,RTHLTH2,28,Don't know
+3,3 GOOD,3,MNHLTH2,28,Good
+2,2 VERY GOOD,2,MNHLTH2,28,Very good
+1,1 EXCELLENT,1,MNHLTH2,28,Excellent
+4,4 FAIR,4,MNHLTH2,28,Fair
+5,5 POOR,5,MNHLTH2,28,Poor
+-1,-1 INAPPLICABLE,inapplicable,MNHLTH2,28,Inapplicable
+-7,-7 REFUSED,refused,MNHLTH2,28,Refused
+-8,-8 DK,dont_know,MNHLTH2,28,Don't know
+2,2 NO,2,ADLHLP1,28,No
+1,1 YES,1,ADLHLP1,28,Yes
+-1,-1 INAPPLICABLE,inapplicable,ADLHLP1,28,Inapplicable
+-7,-7 REFUSED,refused,ADLHLP1,28,Refused
+2,2 NO,2,IADLHP1,28,No
+1,1 YES,1,IADLHP1,28,Yes
+-1,-1 INAPPLICABLE,inapplicable,IADLHP1,28,Inapplicable
+-7,-7 REFUSED,refused,IADLHP1,28,Refused
+-8,-8 DK,dont_know,IADLHP1,28,Don't know
+2,2 NO,no,HIBPDXY1,28,No
+-1,-1 INAPPLICABLE,inapplicable,HIBPDXY1,28,Inapplicable
+1,1 YES,yes,HIBPDXY1,28,Yes
+-8,-8 DK,dont_know,HIBPDXY1,28,Don't know
+-7,-7 REFUSED,refused,HIBPDXY1,28,Refused
+2,2 NO,no,CHDDXY1,28,No
+-1,-1 INAPPLICABLE,inapplicable,CHDDXY1,28,Inapplicable
+1,1 YES,yes,CHDDXY1,28,Yes
+-8,-8 DK,dont_know,CHDDXY1,28,Don't know
+-7,-7 REFUSED,refused,CHDDXY1,28,Refused
+2,2 NO,no,ANGIDXY1,28,No
+-1,-1 INAPPLICABLE,inapplicable,ANGIDXY1,28,Inapplicable
+1,1 YES,yes,ANGIDXY1,28,Yes
+-8,-8 DK,dont_know,ANGIDXY1,28,Don't know
+-7,-7 REFUSED,refused,ANGIDXY1,28,Refused
+2,2 NO,no,MIDXY1,28,No
+-1,-1 INAPPLICABLE,inapplicable,MIDXY1,28,Inapplicable
+1,1 YES,yes,MIDXY1,28,Yes
+-8,-8 DK,dont_know,MIDXY1,28,Don't know
+-7,-7 REFUSED,refused,MIDXY1,28,Refused
+1,1 YES,yes,OHRTDXY1,28,Yes
+2,2 NO,no,OHRTDXY1,28,No
+-1,-1 INAPPLICABLE,inapplicable,OHRTDXY1,28,Inapplicable
+-8,-8 DK,dont_know,OHRTDXY1,28,Don't know
+-7,-7 REFUSED,refused,OHRTDXY1,28,Refused
+2,2 NO,no,STRKDXY1,28,No
+-1,-1 INAPPLICABLE,inapplicable,STRKDXY1,28,Inapplicable
+1,1 YES,yes,STRKDXY1,28,Yes
+-8,-8 DK,dont_know,STRKDXY1,28,Don't know
+-7,-7 REFUSED,refused,STRKDXY1,28,Refused
+2,2 NO,no,EMPHDXY1,28,No
+-1,-1 INAPPLICABLE,inapplicable,EMPHDXY1,28,Inapplicable
+1,1 YES,yes,EMPHDXY1,28,Yes
+-8,-8 DK,dont_know,EMPHDXY1,28,Don't know
+-7,-7 REFUSED,refused,EMPHDXY1,28,Refused
+1,1 YES,yes,CHOLDXY1,28,Yes
+2,2 NO,no,CHOLDXY1,28,No
+-1,-1 INAPPLICABLE,inapplicable,CHOLDXY1,28,Inapplicable
+-8,-8 DK,dont_know,CHOLDXY1,28,Don't know
+-7,-7 REFUSED,refused,CHOLDXY1,28,Refused
+2,2 NO,no,CANCERY1,28,No
+-1,-1 INAPPLICABLE,inapplicable,CANCERY1,28,Inapplicable
+1,1 YES,yes,CANCERY1,28,Yes
+-8,-8 DK,dont_know,CANCERY1,28,Don't know
+-7,-7 REFUSED,refused,CANCERY1,28,Refused
+2,2 NO,no,DIABDXY1_M18,28,No
+1,1 YES,yes,DIABDXY1_M18,28,Yes
+-1,-1 INAPPLICABLE,inapplicable,DIABDXY1_M18,28,Inapplicable
+-8,-8 DK,dont_know,DIABDXY1_M18,28,Don't know
+-7,-7 REFUSED,refused,DIABDXY1_M18,28,Refused
+2,2 NO,no,ASTHDXY1,28,No
+1,1 YES,yes,ASTHDXY1,28,Yes
+-1,-1 INAPPLICABLE,inapplicable,ASTHDXY1,28,Inapplicable
+-8,-8 DK,dont_know,ASTHDXY1,28,Don't know
+-7,-7 REFUSED,refused,ASTHDXY1,28,Refused
+1,1 YES,yes,ARTHDXY1,28,Yes
+2,2 NO,no,ARTHDXY1,28,No
+-1,-1 INAPPLICABLE,inapplicable,ARTHDXY1,28,Inapplicable
+-8,-8 DK,dont_know,ARTHDXY1,28,Don't know
+-7,-7 REFUSED,refused,ARTHDXY1,28,Refused
+2,2 NON-HISPANIC WHITE ONLY,2,RACETHX,28,Non-hispanic white only
+3,3 NON-HISPANIC BLACK ONLY,3,RACETHX,28,Non-hispanic black only
+4,4 NON-HISPANIC ASIAN ONLY,4,RACETHX,28,Non-hispanic asian only
+1,1 HISPANIC,1,RACETHX,28,Hispanic
+5,5 NON-HISPANIC OTHER RACE OR MULTIPLE RACE,5,RACETHX,28,Non-hispanic other race or multiple race
